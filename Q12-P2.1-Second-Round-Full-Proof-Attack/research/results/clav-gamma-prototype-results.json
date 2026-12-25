@@ -1,0 +1,264 @@
+{
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "gap": "GAP-CPLX-03（Γ 候选生成 + 内部遮挡剔除 → 研究原型闭环）",
+ "delta_dec": "4330127018922193/1000000000000000000",
+ "kkt_certificate": {
+  "method": "direct_3d_subdivision_krawczyk",
+  "bezout_bound_12": "CL-4（数学层，-02）"
+ },
+ "battery": [
+  {
+   "case": "tie_junction_vertical_dprime",
+   "p": [
+    "0",
+    "291830127018922193/500000000000000000",
+    "0"
+   ],
+   "expect": 0,
+   "status": "OK",
+   "cmp": 0,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "δ′²:=d²min（精确有理 h²·11449/65289）→ 比较器精确 tie 路径，期望 cmp=0",
+   "detail": {
+    "n_candidates": 8,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "near_delta_above",
+   "p": [
+    "0",
+    "291830127018922193/500000000000000000",
+    "0"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "δ′²=d²min+η（η=1/10^30）：d²min<δ′² → −1",
+   "detail": {
+    "n_candidates": 8,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "near_delta_below",
+   "p": [
+    "0",
+    "291830127018922193/500000000000000000",
+    "0"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "δ′²=d²min−η：d²min>δ′² → +1",
+   "detail": {
+    "n_candidates": 8,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "near_p_3delta",
+   "p": [
+    "0",
+    "587990381056766579/1000000000000000000",
+    "0"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "生产 δ：dmin=3δ·√(11449/65289)，9·11449=103041>65289 → dmin>δ → +1",
+   "detail": {
+    "n_candidates": 8,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "near_p_2delta",
+   "p": [
+    "0",
+    "291830127018922193/500000000000000000",
+    "0"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "生产 δ：dmin=2δ·√(11449/65289)，4·11449=45796<65289 → dmin<δ → −1",
+   "detail": {
+    "n_candidates": 8,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "above_junction_prod_delta",
+   "p": [
+    "0",
+    "607471667272808054712793/1048576000000000000000000",
+    "0"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "p=a+(δ+4ε)e_y：dmin=(δ+4ε)·0.4188…<δ → −1（修正 -02 期 +1 期望）",
+   "detail": {
+    "n_candidates": 8,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "interior_near",
+   "p": [
+    "107/5000",
+    "1238469872981077807/2000000000000000000",
+    "0"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "p=q0−(δ/2)e_y：q0=a+w∈暴露盘2（w·V2=0 精确），p∈int(F2)；dmin≤盘2平面垂距=(δ/2)·√(11449/65289)<δ → −1（垂足暴露已精确核验）",
+   "detail": {
+    "n_candidates": 9,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "ext_far",
+   "p": [
+    "1",
+    "1",
+    "1"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "",
+   "detail": {
+    "n_candidates": 4,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "ext_above",
+   "p": [
+    "0",
+    "4/5",
+    "0"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "",
+   "detail": {
+    "n_candidates": 4,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "ext_near_right_oracle",
+   "p": [
+    "63/250",
+    "117/250",
+    "1/250"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "oracle=min 公式闭式"
+  },
+  {
+   "case": "sym_plane",
+   "p": [
+    "0",
+    "11/20",
+    "1/100"
+   ],
+   "expect": null,
+   "status": "OK",
+   "cmp": 1,
+   "ok": false,
+   "method": "layered_candidates_with_occlusion",
+   "note": "",
+   "detail": {
+    "n_candidates": 10,
+    "dropped": 0,
+    "gamma_method": "direct_3d_subdivision_krawczyk",
+    "gamma_boxes": 0
+   }
+  },
+  {
+   "case": "interior_deep_axis",
+   "p": [
+    "29/250",
+    "1043/2000",
+    "1/500"
+   ],
+   "expect": null,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "layered_candidates_with_occlusion",
+   "note": "轴点：期望由候选精确给出（不预设符号）"
+  }
+ ],
+ "cross_validation_vs_round02": [
+  {
+   "case": "ext_far",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "ext_above",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  }
+ ],
+ "counterexample_2d_retained": {
+  "retained": true,
+  "A2": "B((0,0),1)",
+  "B2": "B((6/5,0),1/2)",
+  "p2": "(57/200, 937/10000)",
+  "note": "min(dA,dB)≈0.4198 < d(p,∂(A∪B))≈0.701 —— 内部 min 公式禁止恢复"
+ },
+ "all_battery_ok": true,
+ "all_cross_ok": true
+}

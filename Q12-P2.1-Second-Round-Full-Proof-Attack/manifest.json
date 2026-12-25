@@ -1,0 +1,255 @@
+{
+ "kind": "q12_p2_1_second_round_full_proof_attack_manifest",
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "generated_at": "2026-12-26",
+ "file_count": 46,
+ "total_bytes": 1595699,
+ "files": [
+  {
+   "path": "04-144-software-certificates/Q12-P2.1-144项软件证书追踪矩阵-v2.md",
+   "sha256": "d8186e3fdfe8929ab5c9ac9aecfdfd07a5e4d582102b098566881c1ff621bf05",
+   "bytes": 2762
+  },
+  {
+   "path": "04-144-software-certificates/backfill_certificates_v2.py",
+   "sha256": "481719791a05a84b8776d8876d979c52f8c064ea7bb96a869e0e4474747d4e6c",
+   "bytes": 7934
+  },
+  {
+   "path": "04-144-software-certificates/certificates-144-v2.json",
+   "sha256": "1c339e642fa6c52b3d2043c73e65c5e3032a502a2b110388d7d0867b9c3a6238",
+   "bytes": 970215
+  },
+  {
+   "path": "04-144-software-certificates/sc-runners/evidence/sc7-run-results.json",
+   "sha256": "cf75535d19cbdcc3051ba5932a22052caa2747ef4c4b7a024702d23daff705ab",
+   "bytes": 48501
+  },
+  {
+   "path": "04-144-software-certificates/sc-runners/sc7_runner.py",
+   "sha256": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612",
+   "bytes": 25027
+  },
+  {
+   "path": "05-strict-iff-comparator-proof/Q12-P2.1-统一严格iff比较器规范-v2.md",
+   "sha256": "705cb23e7ce568c035322475ca1e32499d4da1d3c751279705a9997b2af18040",
+   "bytes": 3364
+  },
+  {
+   "path": "05-strict-iff-comparator-proof/comparator_suite.py",
+   "sha256": "f7c73dda33c8a8460b61a76651257d7543fb7a904fe5d16d68d2b8468bc4ef41",
+   "bytes": 8618
+  },
+  {
+   "path": "05-strict-iff-comparator-proof/results/comparator-suite-results.json",
+   "sha256": "35658089a6b0a11179e09e61ed2dbd6fd1ef7172958fd90b571bc2da328bbb25",
+   "bytes": 15732
+  },
+  {
+   "path": "06-root-isolation-and-branch-completeness/Q12-P2.1-根隔离与分支完备性证明-v2.md",
+   "sha256": "26e076d8b7421763e7a1bda82c9391e142146e9590b81445509af084d1303428",
+   "bytes": 3985
+  },
+  {
+   "path": "07-binary64-and-transcendental-error-proof/Q12-P2.1-binary64与超越函数误差证明-v2.md",
+   "sha256": "398bb12d78fb2c2a2e4202fef64854839eed1cd2650ac59a9a142e7a600eb5ab",
+   "bytes": 4503
+  },
+  {
+   "path": "09-formal-test-results/EXECUTION-SUMMARY.md",
+   "sha256": "5c30d72ec2f94dae1452cd51503f10021458e35264c5f9c4b7685900532a2180",
+   "bytes": 4068
+  },
+  {
+   "path": "09-formal-test-results/baseline-q12-test-vectors-v2.json",
+   "sha256": "6709180769b7a795a95052071c66b92896326ba000020416ca0dd45e234a9a87",
+   "bytes": 19673
+  },
+  {
+   "path": "09-formal-test-results/build_baseline_v2.py",
+   "sha256": "fe8c2bacb0eb1ff5d3672b14245db7612ccc57fd8d2873cdd4c7215f0ae9b6a3",
+   "bytes": 3367
+  },
+  {
+   "path": "09-formal-test-results/execution-record.json",
+   "sha256": "8f5a89def32172296555c872e5456c611fc9ea92e4773a9452e1d656c0dfe08b",
+   "bytes": 11499
+  },
+  {
+   "path": "09-formal-test-results/formal-runner-v2.mjs",
+   "sha256": "0619dc4a00d618c0adbce30ca5da3f3a38d53a5385a226f9434c3f78607fac7a",
+   "bytes": 14572
+  },
+  {
+   "path": "10-counterexamples-and-boundary-cases/失败与反例矩阵-v2.md",
+   "sha256": "fd7f4590d64b3853740d88d93f8aee9fdf73b00cf5218251e2cb1d0973346353",
+   "bytes": 6582
+  },
+  {
+   "path": "10-counterexamples-and-boundary-cases/未解决问题总表-v2.md",
+   "sha256": "67b9cdeecc5630a7542d00ce6017c15c20b9b40062a928c0e7d3f7e63e87e3f9",
+   "bytes": 3978
+  },
+  {
+   "path": "18-parts-matrix-v2.json",
+   "sha256": "bcd95d3b6fbde621878a465ed523f2463ad51372beb6b84936e4ffd30149eea9",
+   "bytes": 3595
+  },
+  {
+   "path": "18-parts-matrix-v2.md",
+   "sha256": "5c150255ec2b86bf10505ad69f159b0127d307c4a5bc75e48e0aba2da08d71d4",
+   "bytes": 2219
+  },
+  {
+   "path": "FINAL-ENGINEERING-REPORT.md",
+   "sha256": "f72e26033950ee10bdccd470903fb352051697452d6c4d3e64ed07fc1b36c232",
+   "bytes": 5918
+  },
+  {
+   "path": "G-P2F-PROOF-GATE-AUDIT.md",
+   "sha256": "18c117720ce06a25d48a809e2aea9634f2ed993aea1a968092c69e53f2d67d7f",
+   "bytes": 2183
+  },
+  {
+   "path": "GPT-READ-FIRST.txt",
+   "sha256": "fa9ffafe5027ad62f8e8c2fc4fef3fa6f15c2c9797774c80d3b085fce35c490b",
+   "bytes": 2119
+  },
+  {
+   "path": "README.md",
+   "sha256": "8d9d0caaabf80f5ffe90a12bd7be075d29696cea78247de75496c383fc12c2c1",
+   "bytes": 2073
+  },
+  {
+   "path": "RESUME-STATE.md",
+   "sha256": "fd04db377c69e0c01aa6a1509765636f3051faedd1a6344e8138e1dbfcfaed9f",
+   "bytes": 13413
+  },
+  {
+   "path": "research/clav_gamma_prototype.py",
+   "sha256": "975193b965b8b5c88ba515ef32886e7ce73cb61ca94a9746ef647963f2042f03",
+   "bytes": 32036
+  },
+  {
+   "path": "research/combo_battery.py",
+   "sha256": "3e4638a633051c5b42d4bad7481b4178c43cba588223c057f4ebfbfeacc1ff56",
+   "bytes": 24569
+  },
+  {
+   "path": "research/hand_prototype.py",
+   "sha256": "d7a0904a0ef439541b4a158a8a5e367bac062ea649197e1857835517c8ffbec7",
+   "bytes": 32172
+  },
+  {
+   "path": "research/head_kkt_prototype.py",
+   "sha256": "57d9fdb9d8a5cf2745d98faecc0bead7e5672441877dfb580cdb1430a3e7a2b9",
+   "bytes": 31395
+  },
+  {
+   "path": "research/ivfast.py",
+   "sha256": "3744a5697ac2839a04c24bc1b694608ef7a56b4511790e47a5b5e005e08f95f6",
+   "bytes": 3213
+  },
+  {
+   "path": "research/results/clav-gamma-prototype-results.json",
+   "sha256": "8ba99d720b387e9b62820c8f7b9ae4809488ef2dbfd47153315ba27b1f7e9798",
+   "bytes": 6013
+  },
+  {
+   "path": "research/results/combo-battery-results.json",
+   "sha256": "55a68f9349041ad8e128cdf0fa33e8b13366b000100ee1bae7a9c95ab1181bc3",
+   "bytes": 7331
+  },
+  {
+   "path": "research/results/hand-prototype-results.json",
+   "sha256": "c0c709e15117300f7f1a53d7d500ee94967a5670cbf7fc938b61c327aa80509d",
+   "bytes": 7533
+  },
+  {
+   "path": "research/results/head-kkt-prototype-results.json",
+   "sha256": "f3c494c2fcd4af8bf0fcbcdde30024a206ff684fc44d5b369dbbf23dfc19af2b",
+   "bytes": 4616
+  },
+  {
+   "path": "research/results/torso-frac-tie-results.json",
+   "sha256": "2d508ca1a8ebf1f69dd81d023a4a4866df179baf3845cf224ed5ea991e19b945",
+   "bytes": 44711
+  },
+  {
+   "path": "research/torso_frac_tie_prototype.py",
+   "sha256": "395e29b6d2384e78844f9060430fb68a73b4ba4c58fd361b43d8007533d810c0",
+   "bytes": 50841
+  },
+  {
+   "path": "research/vendor/exact_frustum.py",
+   "sha256": "12d7d1d53441f077f24c8414fa006478bdf77994dac300bd19dcd7763eeaa5ee",
+   "bytes": 18999
+  },
+  {
+   "path": "research/vendor/exact_math.py",
+   "sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+   "bytes": 18128
+  },
+  {
+   "path": "research/vendor/fia_interval.py",
+   "sha256": "c3c9e59b83df350dbbedbb8770d237531cc3cb668150a18682272b306a4aae2c",
+   "bytes": 6092
+  },
+  {
+   "path": "research/vendor/kfield.py",
+   "sha256": "29169d2a1e4e63abe72c885a3c4c827ae18eb345f4f5ddae843df348a80b2459",
+   "bytes": 16507
+  },
+  {
+   "path": "research/vendor/p2_exact_algorithms.py",
+   "sha256": "a064df69fbab34547479749f59892c63e54e2722738eaa5ce0fe93869604ebc3",
+   "bytes": 13479
+  },
+  {
+   "path": "research/vendor/palm_exact.py",
+   "sha256": "e062f1819f3bbc49e918c2a2433a81baf2723e12ac259bf7c291c0112535f3dd",
+   "bytes": 3404
+  },
+  {
+   "path": "research/vendor/quadratic_field.py",
+   "sha256": "c750e6e7899f278e1cdc3030a43472302d3ea0f4650d5ee14b86e590045d00c5",
+   "bytes": 8379
+  },
+  {
+   "path": "research/vendor/torso_exact.py",
+   "sha256": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+   "bytes": 51127
+  },
+  {
+   "path": "research/vendor/torso_symmetry.py",
+   "sha256": "5103051b8e757600455625d9174908469722d8ad486ec145a93d22c5b8f907e3",
+   "bytes": 10041
+  },
+  {
+   "path": "research/vendor/verify_head_spurious_point.py",
+   "sha256": "ffe9a8339a17131dc5d31f740d218bdf88e2fd20334b58ed580d3ef531be50ad",
+   "bytes": 3697
+  },
+  {
+   "path": "research/xcore.py",
+   "sha256": "2b1ced695c22da03eec55c20475e4b26997136b671d98eb3eed16b27c43de1bd",
+   "bytes": 15516
+  }
+ ],
+ "integrity_checks": {
+  "frozen_baseline_sha_ok": true,
+  "frozen_baseline_sha256": "b796fa53e57dd581daee5e3d5b0e94f6e7c287d008497459645e5ba7afb79dbf",
+  "production_modules_sha256": {
+   "ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+   "regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+   "denseGrid.js": "10588c92e46cdb2001e2eef13e058fd1ac0480ba9ef3d2904d5cb265c6a21f0a",
+   "hash.js": "8e5d136522bbf65eb081006a2998af76a05d621b9b78369cf13ed3d0f5624657"
+  },
+  "frozen_runner_sha256": "e25b9d429a87fe24bc2cf51d17164b4b40644bd02da7b309d428d198e43a01d4",
+  "jarvis_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "jarvis_head_ok": true,
+  "tracked_files_clean": true,
+  "tracked_dirty_list": [],
+  "sha_sums_selfcheck_ok": true
+ }
+}

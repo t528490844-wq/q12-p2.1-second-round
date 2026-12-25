@@ -1,0 +1,1864 @@
+{
+ "meta": {
+  "route": "E1_AN 驻点消元（-02 同构）+ 结构化区间求值 + 1D 细分/区间牛顿 + 模素数度数证书",
+  "correction_v2": "初版把 Nd/Dd 当作 theta-极小闭式并沿曲线求导（E1_curve）为错误前提：theta-极小化乘子满足四次方程、无有理闭式；Nd/Dd 仅在 E1(t)=0 驻点处等于真实距离。已废弃 E1_curve 路线；自检改为 E1 根处闭式==直接三维重构。",
+  "shell_scaling": "-02 约定内壳 c=93/100 以 r0->c*r0, rc->c*rc 复用 c=1 公式；本轮独立推导统一式并证明零集相同、闭式足点逐项相等（见 docstring）。",
+  "delta": "4330127018922193/1000000000000000000",
+  "delta2": "18749999999999997975071387929249/1000000000000000000000000000000000000",
+  "tie_scope": "分式段内点代数精确 tie 不可有理构造（S(t)=完全 p 次幂为超椭圆条件，v^p=t^2(3-2t) 亏格>0）；精确 tie 由接缝有理构造承担；内点代数 tie 走 UNRESOLVED fail-closed，如实计数不伪造。",
+  "segs": {
+   "seg2": {
+    "seg": 2,
+    "y0": "9/50",
+    "yt": "4/25",
+    "r0": "17/100",
+    "rc": "27/500",
+    "p": 10,
+    "q": 9
+   },
+   "seg5": {
+    "seg": 5,
+    "y0": "-3/10",
+    "yt": "9/50",
+    "r0": "17/200",
+    "rc": "73/1000",
+    "p": 20,
+    "q": 17
+   }
+  }
+ },
+ "allpass": true,
+ "selfchecks": {
+  "seg2_c1": {
+   "S1": {
+    "n_roots": 2,
+    "roots": [
+     {
+      "t": 0.32238974338874576,
+      "closed": 0.4163476361050592,
+      "direct": 0.41634763610505937,
+      "kappa": 3.162150852686139,
+      "ell_residual": -4.440892098500626e-16,
+      "rel_direct": 3.9998654790428835e-16
+     },
+     {
+      "t": 0.7815667083965885,
+      "closed": 0.42180285504889864,
+      "direct": 0.42180285504889853,
+      "kappa": 2.8366847772183004,
+      "ell_residual": 1.7763568394002505e-15,
+      "rel_direct": 2.632089876433982e-16
+     }
+    ],
+    "max_rel_direct": 3.9998654790428835e-16,
+    "max_abs_ell_residual": 1.7763568394002505e-15,
+    "ok": true,
+    "vacuous": false,
+    "note": "闭式仅在 E1 根处有效（v2 语义修正）；n_roots=0 为该查询点无内点驻点（vacuous 通过，全局极小归端点环，由 S2 覆盖）；初版 theta-扫描@任意t 自检已废弃"
+   },
+   "S2": {
+    "brute_min": 0.057652213126420784,
+    "refined_min": 0.05765215525439431,
+    "cand_min": 0.057652155203194326,
+    "cand_source": "('endpoint', 1.0)",
+    "rel_diff": 8.88084435497114e-10,
+    "threshold": 1e-06,
+    "n_roots": 2,
+    "ok": true
+   }
+  },
+  "seg2_cinner": {
+   "S1": {
+    "n_roots": 2,
+    "roots": [
+     {
+      "t": 0.38404219205384327,
+      "closed": 0.4011011320570735,
+      "direct": 0.4011011320570735,
+      "kappa": 3.2680267118037927,
+      "ell_residual": -2.220446049250313e-16,
+      "rel_direct": 0.0
+     },
+     {
+      "t": 0.7343342088844316,
+      "closed": 0.4032902227644516,
+      "direct": 0.4032902227644517,
+      "kappa": 2.998533063484693,
+      "ell_residual": -7.771561172376096e-16,
+      "rel_direct": 2.752913316407378e-16
+     }
+    ],
+    "max_rel_direct": 2.752913316407378e-16,
+    "max_abs_ell_residual": 7.771561172376096e-16,
+    "ok": true,
+    "vacuous": false,
+    "note": "闭式仅在 E1 根处有效（v2 语义修正）；n_roots=0 为该查询点无内点驻点（vacuous 通过，全局极小归端点环，由 S2 覆盖）；初版 theta-扫描@任意t 自检已废弃"
+   },
+   "S2": {
+    "brute_min": 0.06347127188417392,
+    "refined_min": 0.06347118829944969,
+    "cand_min": 0.06347118824824968,
+    "cand_source": "('endpoint', 1.0)",
+    "rel_diff": 8.066652593522718e-10,
+    "threshold": 1e-06,
+    "n_roots": 2,
+    "ok": true
+   }
+  },
+  "seg5_c1": {
+   "S1": {
+    "n_roots": 2,
+    "roots": [
+     {
+      "t": 0.20761168959853632,
+      "closed": 0.05269558113112949,
+      "direct": 0.05269558113112945,
+      "kappa": 2.0339393171017153,
+      "ell_residual": 1.7763568394002505e-15,
+      "rel_direct": 6.583942861015469e-16
+     },
+     {
+      "t": 0.7348473572075636,
+      "closed": 6.471332278756288e-05,
+      "direct": 6.471332278756193e-05,
+      "kappa": -0.03725896552676084,
+      "ell_residual": -1.1102230246251565e-15,
+      "rel_direct": 1.465968459136425e-14
+     }
+    ],
+    "max_rel_direct": 1.465968459136425e-14,
+    "max_abs_ell_residual": 1.7763568394002505e-15,
+    "ok": true,
+    "vacuous": false,
+    "note": "闭式仅在 E1 根处有效（v2 语义修正）；n_roots=0 为该查询点无内点驻点（vacuous 通过，全局极小归端点环，由 S2 覆盖）；初版 theta-扫描@任意t 自检已废弃"
+   },
+   "S2": {
+    "brute_min": 6.474643693246216e-05,
+    "refined_min": 6.471332278756171e-05,
+    "cand_min": 6.471332278756288e-05,
+    "cand_source": "('E1_root', 0.7348473572075636)",
+    "rel_diff": 1.8010469640819258e-14,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   }
+  },
+  "seg5_cinner": {
+   "S1": {
+    "n_roots": 2,
+    "roots": [
+     {
+      "t": 0.23160937759011452,
+      "closed": 0.05005841568159704,
+      "direct": 0.05005841568159704,
+      "kappa": 2.0901074273569185,
+      "ell_residual": -2.220446049250313e-16,
+      "rel_direct": 0.0
+     },
+     {
+      "t": 0.7441230688233718,
+      "closed": 0.00022900085556606877,
+      "direct": 0.00022900085556606817,
+      "kappa": -0.07626616910361969,
+      "ell_residual": -4.440892098500626e-16,
+      "rel_direct": 2.603969288206377e-15
+     }
+    ],
+    "max_rel_direct": 2.603969288206377e-15,
+    "max_abs_ell_residual": 4.440892098500626e-16,
+    "ok": true,
+    "vacuous": false,
+    "note": "闭式仅在 E1 根处有效（v2 语义修正）；n_roots=0 为该查询点无内点驻点（vacuous 通过，全局极小归端点环，由 S2 覆盖）；初版 theta-扫描@任意t 自检已废弃"
+   },
+   "S2": {
+    "brute_min": 0.00022902763376636646,
+    "refined_min": 0.00022900085556606958,
+    "cand_min": 0.00022900085556606877,
+    "cand_source": "('E1_root', 0.7441230688233718)",
+    "rel_diff": 3.5508672111905017e-15,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   }
+  }
+ },
+ "modular_degree_certificates": {
+  "seg2": {
+   "per_prime": [
+    {
+     "mod": 769,
+     "deg_resultant": 242,
+     "strip_u": 8,
+     "strip_R": 6,
+     "deg_squarefree": 180
+    },
+    {
+     "mod": 1009,
+     "deg_resultant": 242,
+     "strip_u": 8,
+     "strip_R": 6,
+     "deg_squarefree": 180
+    },
+    {
+     "mod": 2003,
+     "deg_resultant": 242,
+     "strip_u": 8,
+     "strip_R": 6,
+     "deg_squarefree": 180
+    }
+   ],
+   "expect": {
+    "deg_resultant": 242,
+    "strip_u": 8,
+    "strip_R": 6,
+    "deg_squarefree": 180
+   },
+   "ok": true
+  },
+  "seg5": {
+   "per_prime": [
+    {
+     "mod": 769,
+     "deg_resultant": 466,
+     "strip_u": 24,
+     "strip_R": 6,
+     "deg_squarefree": 340
+    },
+    {
+     "mod": 1009,
+     "deg_resultant": 466,
+     "strip_u": 24,
+     "strip_R": 6,
+     "deg_squarefree": 340
+    },
+    {
+     "mod": 2003,
+     "deg_resultant": 466,
+     "strip_u": 24,
+     "strip_R": 6,
+     "deg_squarefree": 340
+    }
+   ],
+   "expect": {
+    "deg_resultant": 466,
+    "strip_u": 24,
+    "strip_R": 6,
+    "deg_squarefree": 340
+   },
+   "ok": true
+  }
+ },
+ "battery": [
+  {
+   "tag": "generic_seg2",
+   "note": "一般点全管线双壳含双接缝环；认证符号须与细化 oracle 一致",
+   "p": [
+    "2/5",
+    "1/2",
+    "1/25"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 61,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "132612452243170970254384525596354728363/170141183460469231731687303715884105728",
+        "t_hi": "133755871338904217121203864425722987403/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "54847315542797797433589691840025717649/170141183460469231731687303715884105728",
+        "t_hi": "54859867161304938372414744887369560443/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "shell": "93/100",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 67,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "62368182683491189182253612821027016097/85070591730234615865843651857942052864",
+        "t_hi": "250181349498864970769497191401460908385/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "65304559658609459299730304631925846231/170141183460469231731687303715884105728",
+        "t_hi": "8170196937194412050799780423476533337/21267647932558653966460912964485513216",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "93/100",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "93/100",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 4
+    }
+   },
+   "oracle": {
+    "brute_min": 0.057652213126420784,
+    "refined_min": 0.05765215525439431,
+    "cand_min": 0.057652155203194326,
+    "cand_source": "('endpoint', 1.0)",
+    "rel_diff": 8.88084435497114e-10,
+    "threshold": 1e-06,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": 1,
+    "oracle_rel": 8.88084435497114e-10
+   },
+   "passed": true
+  },
+  {
+   "tag": "generic_seg5",
+   "note": "一般点全管线双壳含双接缝环；认证符号须与细化 oracle 一致",
+   "p": [
+    "2/5",
+    "1/2",
+    "1/25"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 39,
+       "budget_exhausted": false
+      },
+      "candidates": [],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 0,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 0,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 0
+     },
+     "top_cut_check": {
+      "n_checked": 0,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "shell": "93/100",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 39,
+       "budget_exhausted": false
+      },
+      "candidates": [],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 0,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 0,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 0
+     },
+     "top_cut_check": {
+      "n_checked": 0,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "93/100",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "93/100",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {}
+   },
+   "oracle": {
+    "brute_min": 0.4442437810155866,
+    "refined_min": 0.4442437134392946,
+    "cand_min": 0.4442437132160945,
+    "cand_source": "('endpoint', 1.0)",
+    "rel_diff": 5.024270750168083e-10,
+    "threshold": 1e-06,
+    "n_roots": 0,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": 1,
+    "oracle_rel": 5.024270750168083e-10
+   },
+   "passed": true
+  },
+  {
+   "tag": "w_seg2_deep_near_patchside",
+   "note": "w-族 patch 侧：内点候选主导；认证符号==细化 oracle 符号",
+   "p": [
+    "84/625",
+    "1355669872981077807/4000000000000000000",
+    "1736/15625"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 139,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "337974840116659822416869382020539599665/340282366920938463463374607431768211456",
+        "t_hi": "168991629383998553035225255234239044901/170141183460469231731687303715884105728",
+        "cmp": -1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "75627294897194306549407876757975173123/340282366920938463463374607431768211456",
+        "t_hi": "18925057596541956734400559043451803137/85070591730234615865843651857942052864",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 1,
+      "n_pos": 1,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     -1,
+     1
+    ],
+    "seam_min": -1,
+    "decision": -1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": {
+    "brute_min": 2.281693838626307e-08,
+    "refined_min": 2.179897756306912e-11,
+    "cand_min": 2.179897751634922e-11,
+    "cand_source": "('E1_root', 0.9932344276685865)",
+    "rel_diff": 2.1432150920637158e-09,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": -1,
+    "oracle_rel": 2.1432150920637158e-09
+   },
+   "passed": true
+  },
+  {
+   "tag": "w_seg2_mid_far_patchside",
+   "note": "w-族 patch 侧：内点候选主导；认证符号==细化 oracle 符号",
+   "p": [
+    "84/625",
+    "297/1000",
+    "1736/15625"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 91,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "125765288139868322561179212372294968539/170141183460469231731687303715884105728",
+        "t_hi": "126093881195423999755168818810817044025/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "48900472570016714126271884713146426377/340282366920938463463374607431768211456",
+        "t_hi": "48991717280303433235454809091597991065/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": {
+    "brute_min": 3.55587361380192e-05,
+    "refined_min": 3.550968987399738e-05,
+    "cand_min": 3.550968987399712e-05,
+    "cand_source": "('E1_root', 0.74035445338101)",
+    "rel_diff": 7.251485914943597e-15,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": 1,
+    "oracle_rel": 7.251485914943597e-15
+   },
+   "passed": true
+  },
+  {
+   "tag": "w_seg2_far_patchside",
+   "note": "w-族 patch 侧：内点候选主导；认证符号==细化 oracle 符号",
+   "p": [
+    "84/625",
+    "6/25",
+    "1736/15625"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 87,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "143860809441329120224016065541359758339/340282366920938463463374607431768211456",
+        "t_hi": "145770307222574752858479423042508790169/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "20223700453633938747816116293419600771/340282366920938463463374607431768211456",
+        "t_hi": "21009360079660444456974664400772790709/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": {
+    "brute_min": 0.0005471249537510654,
+    "refined_min": 0.0005471238999541096,
+    "cand_min": 0.000547123899954108,
+    "cand_source": "('E1_root', 0.42348467499191733)",
+    "rel_diff": 2.7742948929977648e-15,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": 1,
+    "oracle_rel": 2.7742948929977648e-15
+   },
+   "passed": true
+  },
+  {
+   "tag": "exact_tie_seg2_t1_above",
+   "note": "w=delta 远侧：接缝点 q* 全有理且为严格 argmin，d^2=delta^2 精确 ⟹ cmp=0（精确证书，浮点 oracle 不适用）",
+   "p": [
+    "84/625",
+    "344330127018922193/1000000000000000000",
+    "1736/15625"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 117,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "10540087548684783510840880766785715959/10633823966279326983230456482242756608",
+        "t_hi": "337324708899275345423537393408011989571/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "79189428926189927800323006705718632509/340282366920938463463374607431768211456",
+        "t_hi": "19913511762253994225713397925856512667/85070591730234615865843651857942052864",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 0,
+    "decision": 0,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": null,
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "expect": 0
+   },
+   "passed": true
+  },
+  {
+   "tag": "near_tie_seg2_minus",
+   "note": "w=delta-eta: 精确有理 H(tau*)=(w^2-delta^2)d(tau*)^2<0 ⟹ cmp=-1；eta=10^-30 浮点不可分辨，精确算术承担",
+   "p": [
+    "84/625",
+    "344330127018922192999999999999/1000000000000000000000000000000",
+    "1736/15625"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 117,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "337282801557913072346908184538020599803/340282366920938463463374607431768211456",
+        "t_hi": "337324708899275345423537393408584643207/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "39594714463094963900161503351623521851/170141183460469231731687303715884105728",
+        "t_hi": "39827023524507988451426795851495724293/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": -1,
+    "decision": -1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": null,
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "expect": -1
+   },
+   "passed": true
+  },
+  {
+   "tag": "near_tie_seg2_plus",
+   "note": "w=delta+eta: 精确有理 H(tau*)>0 且内点严格更远 ⟹ cmp=+1",
+   "p": [
+    "84/625",
+    "344330127018922193000000000001/1000000000000000000000000000000",
+    "1736/15625"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 117,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "21080175097369567021681761533515949297/21267647932558653966460912964485513216",
+        "t_hi": "168662354449637672711768696703716871081/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "39594714463094963900161503354095108659/170141183460469231731687303715884105728",
+        "t_hi": "79654047049015976902853591703860652049/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 54
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "9/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "17/50",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": null,
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "expect": 1
+   },
+   "passed": true
+  },
+  {
+   "tag": "w_seg5_deep_near_patchside",
+   "note": "w-族 patch 侧：内点候选主导；认证符号==细化 oracle 符号",
+   "p": [
+    "237/2500",
+    "-484330127018922193/4000000000000000000",
+    "2449/31250"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 168,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "338235739567378795765873861734142876967/340282366920938463463374607431768211456",
+        "t_hi": "338236345364619683524059153999251341647/340282366920938463463374607431768211456",
+        "cmp": -1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "115750071678307679570960478038168803941/340282366920938463463374607431768211456",
+        "t_hi": "57966989004595675166860542590089068101/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 1,
+      "n_pos": 1,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     -1,
+     1
+    ],
+    "seam_min": -1,
+    "decision": -1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": {
+    "brute_min": 2.478858463969487e-08,
+    "refined_min": 2.2206265493200746e-11,
+    "cand_min": 2.2206265496512677e-11,
+    "cand_source": "('E1_root', 0.9939861621563866)",
+    "rel_diff": 1.4914398854116597e-10,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": -1,
+    "oracle_rel": 1.4914398854116597e-10
+   },
+   "passed": true
+  },
+  {
+   "tag": "w_seg5_mid_far_patchside",
+   "note": "w-族 patch 侧：内点候选主导；认证符号==细化 oracle 符号",
+   "p": [
+    "237/2500",
+    "-163/1000",
+    "2449/31250"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 100,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "130983566596730169677574220994255049101/170141183460469231731687303715884105728",
+        "t_hi": "65496998030635663689112589199971729691/85070591730234615865843651857942052864",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "75538739650448407099341151015786113867/340282366920938463463374607431768211456",
+        "t_hi": "19150244637573719245421976566598476675/85070591730234615865843651857942052864",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": {
+    "brute_min": 3.794138019059414e-05,
+    "refined_min": 3.789942927643726e-05,
+    "cand_min": 3.789942927643732e-05,
+    "cand_source": "('E1_root', 0.7698800492949205)",
+    "rel_diff": 1.6091633400987895e-15,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": 1,
+    "oracle_rel": 1.6091633400987895e-15
+   },
+   "passed": true
+  },
+  {
+   "tag": "w_seg5_far_patchside",
+   "note": "w-族 patch 侧：内点候选主导；认证符号==细化 oracle 符号",
+   "p": [
+    "237/2500",
+    "-11/50",
+    "2449/31250"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 97,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "169555255061126753389387932939879887957/340282366920938463463374607431768211456",
+        "t_hi": "169817105322490622696653536821700221215/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "34731598175202935878138144794997638865/340282366920938463463374607431768211456",
+        "t_hi": "35473176017608582984322290075890337583/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": {
+    "brute_min": 0.0006389055862167953,
+    "refined_min": 0.0006388877899383043,
+    "cand_min": 0.0006388877899383056,
+    "cand_source": "('E1_root', 0.4985470437224725)",
+    "rel_diff": 2.0364180181127635e-15,
+    "threshold": 0.0001,
+    "n_roots": 2,
+    "ok": true
+   },
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "oracle_sign": 1,
+    "oracle_rel": 2.0364180181127635e-15
+   },
+   "passed": true
+  },
+  {
+   "tag": "exact_tie_seg5_t1_above",
+   "note": "w=delta 远侧：接缝点 q* 全有理且为严格 argmin，d^2=delta^2 精确 ⟹ cmp=0（精确证书，浮点 oracle 不适用）",
+   "p": [
+    "237/2500",
+    "-115669872981077807/1000000000000000000",
+    "2449/31250"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 111,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "167978155622548018052053065160100191451/170141183460469231731687303715884105728",
+        "t_hi": "167998067907884920066789127841624418571/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "30079539024739055205365674298892170739/85070591730234615865843651857942052864",
+        "t_hi": "122021209806485262804497029547337104259/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 0,
+    "decision": 0,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": null,
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "expect": 0
+   },
+   "passed": true
+  },
+  {
+   "tag": "near_tie_seg5_minus",
+   "note": "w=delta-eta: 精确有理 H(tau*)=(w^2-delta^2)d(tau*)^2<0 ⟹ cmp=-1；eta=10^-30 浮点不可分辨，精确算术承担",
+   "p": [
+    "237/2500",
+    "-115669872981077807000000000001/1000000000000000000000000000000",
+    "2449/31250"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 111,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "335956311245096036104106130321492325319/340282366920938463463374607431768211456",
+        "t_hi": "41999516976971230016697281960515626647/42535295865117307932921825928971026432",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "30079539024739055205365674297704424707/85070591730234615865843651857942052864",
+        "t_hi": "7626325612905328925281064346668580841/21267647932558653966460912964485513216",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": -1,
+    "decision": -1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": null,
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "expect": -1
+   },
+   "passed": true
+  },
+  {
+   "tag": "near_tie_seg5_plus",
+   "note": "w=delta+eta: 精确有理 H(tau*)>0 且内点严格更远 ⟹ cmp=+1",
+   "p": [
+    "237/2500",
+    "-115669872981077806999999999999/1000000000000000000000000000000",
+    "2449/31250"
+   ],
+   "rows": [
+    {
+     "shell": "1",
+     "analyze": {
+      "method": "1d_subdivision_interval_newton_structural",
+      "subdivision": {
+       "iterations": 111,
+       "budget_exhausted": false
+      },
+      "candidates": [
+       {
+        "kind": "certified_newton",
+        "t_lo": "167978155622548018052053065159469904271/170141183460469231731687303715884105728",
+        "t_hi": "167998067907884920066789127841195664775/170141183460469231731687303715884105728",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       },
+       {
+        "kind": "certified_newton",
+        "t_lo": "120318156098956220821462697200319667281/340282366920938463463374607431768211456",
+        "t_hi": "122021209806485262804497029547976915065/340282366920938463463374607431768211456",
+        "cmp": 1,
+        "exact": false,
+        "resolve_depth": 1
+       }
+      ],
+      "boundary_exact": [
+       {
+        "t": "0",
+        "u": "0",
+        "cmp": null,
+        "note": "A=0 退化端点；接缝环候选归接缝层"
+       }
+      ],
+      "n_interior": 2,
+      "n_tie": 0,
+      "n_neg": 0,
+      "n_pos": 2,
+      "n_unresolved": 0,
+      "n_degenerate": 0,
+      "deg_E1_t": 8,
+      "deg_E1_u": 102
+     },
+     "corroborate": {
+      "ok": true,
+      "checked": 2
+     },
+     "top_cut_check": {
+      "n_checked": 2,
+      "n_bad": 0
+     },
+     "seam_rings": [
+      {
+       "yseam": "-3/10",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      },
+      {
+       "yseam": "-3/25",
+       "shell": "1",
+       "cmps": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "combine": {
+    "interior_and_boundary_cmps": [
+     1,
+     1
+    ],
+    "seam_min": 1,
+    "decision": 1,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "kinds": {
+     "certified_newton": 2
+    }
+   },
+   "oracle": null,
+   "checks": {
+    "corroboration_all_ok": true,
+    "n_unresolved": 0,
+    "n_degenerate": 0,
+    "expect": 1
+   },
+   "passed": true
+  }
+ ]
+}

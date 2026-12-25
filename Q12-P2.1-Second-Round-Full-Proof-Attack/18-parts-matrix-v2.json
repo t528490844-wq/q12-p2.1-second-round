@@ -1,0 +1,138 @@
+{
+ "kind": "q12_p2_1_second_round_18_parts_matrix",
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "status_vocabulary": "-02 STATUS-LEGEND: RUN-PASSED != PROVEN != production certificate",
+ "math_proof": "18/18 PROVEN (inherited from -02, unchanged)",
+ "research_prototype_round2": "6/6 complex closed + cross-part combo battery all green",
+ "research_validation": "144/144 RESEARCH_VALIDATION_VERIFIED (v2, real-run backfilled)",
+ "formal_test": "P3-B runner 30 PASS/0 FAIL/12 SKIP; G_REAL_BODY_AUDIT NOT-RUN (D-20)",
+ "production": "PENDING 144/144 + 6 complex (D-20)",
+ "parts": [
+  {
+   "part_id": 1,
+   "name": "HEAD",
+   "kind": "复杂",
+   "status": "PROVEN（继承-02；本轮原型 all 双 true，中心偏置修正 v2）",
+   "evidence": "run-head-kkt-prototype-results.json"
+  },
+  {
+   "part_id": 2,
+   "name": "NECK",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC-04..12 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 3,
+   "name": "CLAV",
+   "kind": "复杂",
+   "status": "PROVEN 继承；原型电池全绿 587.5s",
+   "evidence": "run-clav-gamma-prototype-results.json"
+  },
+  {
+   "part_id": 4,
+   "name": "DELT_L",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 5,
+   "name": "DELT_R",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 6,
+   "name": "TORSO_SHELL",
+   "kind": "复杂",
+   "status": "PROVEN 继承；分式段 S1/S2+证书 6/6+电池 14/14；对称面 gap 如实",
+   "evidence": "run-torso-frac-tie-results.json"
+  },
+  {
+   "part_id": 7,
+   "name": "TORSO_INNER",
+   "kind": "复杂",
+   "status": "PROVEN 继承；同 6（c=93/100 缩放独立验证）",
+   "evidence": "run-torso-frac-tie-results.json"
+  },
+  {
+   "part_id": 8,
+   "name": "ARM_UPPER_L",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 9,
+   "name": "ARM_UPPER_R",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 10,
+   "name": "ELBOW_L",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 11,
+   "name": "ELBOW_R",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 12,
+   "name": "FOREARM_L",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿；与 WRIST_L 真实重叠实证",
+   "evidence": "sc7-run-results.json + combo"
+  },
+  {
+   "part_id": 13,
+   "name": "FOREARM_R",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 14,
+   "name": "WRIST_L",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 15,
+   "name": "WRIST_R",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  },
+  {
+   "part_id": 16,
+   "name": "HAND_L",
+   "kind": "复杂",
+   "status": "PROVEN 继承；原型 13 用例+v5 见证红线闭环",
+   "evidence": "run-hand-prototype-results.json"
+  },
+  {
+   "part_id": 17,
+   "name": "HAND_R",
+   "kind": "复杂",
+   "status": "PROVEN 继承；镜像同 16",
+   "evidence": "run-hand-prototype-results.json"
+  },
+  {
+   "part_id": 18,
+   "name": "PELVIS",
+   "kind": "简单",
+   "status": "PROVEN 继承；SC 全绿",
+   "evidence": "sc7-run-results.json"
+  }
+ ]
+}

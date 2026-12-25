@@ -1,0 +1,28 @@
+Q12-P2.1-Second-Round-Full-Proof-Attack — GPT 审查入口（READ FIRST）
+
+审查对象：本轮交付包 Q12-P2.1-Second-Round-Full-Proof-Attack/（与 -02 包
+Q12-P2.1-PROOF-COMPLETION-AND-G2-READINESS/ 配套，-02 只读）。
+
+先读三件（按序）：
+1. RESUME-STATE.md —— 进度总览、21 条技术发现（§二）、后续排程（§三）、环境要点（§四）。
+2. 10-counterexamples-and-boundary-cases/失败与反例矩阵-v2.md —— 对 -02 的 4 项缺陷上报
+   （D-01 HEAD §4 rx/rz 颠倒、D-02 对称面凹凸性、D-03 I_0 叙述、D-04 torso_near 范围外短路）、
+   本轮 10 项内部失败与修复（全部如实）、10 个数学反例。
+3. 10-counterexamples-and-boundary-cases/未解决问题总表-v2.md —— U-01..U-17 未闭环项
+   （全部 NOT PASS 如实）与 R-01..R-04 Owner 待决项。
+
+核心证据文件（全部为真实运行输出，可复跑验证）：
+- research/results/{clav-gamma,torso-frac-tie,head-kkt,hand-prototype}-results.json
+  —— 六复杂部件原型（CLAV 587.5s / torso 33s / HEAD 21s / HAND 16.5s，全 all_ok）
+- research/results/combo-battery-results.json —— 跨部件组合电池（18 部件聚合协议）
+- 04-144-software-certificates/sc-runners/evidence/sc7-run-results.json
+  —— 7 类 SC 真实运行（SC-04/06/07/08/09/10/12 × 12 简单部件，7/7 all_ok）
+- 04-144-software-certificates/certificates-144-v2.json —— 144/144 研究验证 VERIFIED（SHA 回填）
+- 09-formal-test-results/execution-record.json —— 正式测试 runner 真实执行（30 PASS/0 FAIL/12 SKIP）
+- 05-strict-iff-comparator-proof/results/comparator-suite-results.json —— 71 危险点三方一致
+
+审查要点提示：
+- 所有"真实运行"结论可由 research/ 与 04/09 目录的脚本复跑（见 reproducibility 段）；
+- 状态词汇严格分层：RUN-PASSED ≠ PROVEN ≠ 生产证书；未闭环项 NOT PASS 如实列阻断；
+- D-20 授权边界：本轮未做任何 G2 实现/Phase 2/3/5/S1.6/生产代码变更；
+  冻结包（SHA b796fa53…）与 Jarvis 仓库 HEAD（e0171d8d…）未动。

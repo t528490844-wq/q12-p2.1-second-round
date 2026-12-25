@@ -1,0 +1,311 @@
+{
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "kind": "cross_part_combo_battery",
+ "research_prototype_only": true,
+ "not_production_test": true,
+ "findings": [
+  "-02 torso_near 对部件 y 范围外的查询点无 far 短路：x=0 对称面附近的范围外点触发全部五段 UNRESOLVED_SYMMETRY_BRANCH（分式段对称面残余的连带效应）；组合层以包含盒 far 预短路（sound 下界，采样验证盒包含性）解决，部件层缺陷如实上报",
+  "WRIST_L 椭球面与 FOREARM_L 内部真实相交（面网格采样实证，含 c+(rx,0,0) 特例点）⟹ 跨部件重叠非空，边界短路必须做全部件 interior 复检（组合层已实现）",
+  "WRIST_L∩int(HAND_L) 粗采样（25×25 网格）未找到重叠点（如实记录，非证明不存在）",
+  "跨部件见证复检：HAND_L 指尖端球面见证点对其余 17 部件 interior 复检通过（部件层见证机制与组合语境相容的实证）"
+ ],
+ "protocol": [
+  "far: all cmp_k=+1 ⟹ +1 (lower bound, sound; box shortcircuit pre-applied)",
+  "exterior: d(p,∂Ω)=min_k d(p,∂P_k) via segment-crossing sandwich lemma",
+  "boundary shortcircuit: p∈∂P_i ∧ p∉int Ω ⟹ -1 (interior None ⟹ no shortcut)",
+  "part fail-closed ⟹ relayed as combo UNRESOLVED (monotone, never optimistic)",
+  "interior overlap: UNRESOLVED fail-closed (no forged decisions)",
+  "cross-part witness recheck: q must avoid interiors of all other parts"
+ ],
+ "battery": [
+  {
+   "case": "far_global",
+   "p": [
+    "0",
+    "2",
+    "0"
+   ],
+   "expect_status": "OK",
+   "expect_cmp": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "combo_all_gt_lower_bound",
+   "piece_cmps": {
+    "HEAD": 1,
+    "NECK": 1,
+    "CLAV": 1,
+    "DELT_L": 1,
+    "DELT_R": 1,
+    "TORSO_SHELL": 1,
+    "TORSO_INNER": 1,
+    "ARM_UPPER_L": 1,
+    "ARM_UPPER_R": 1,
+    "ELBOW_L": 1,
+    "ELBOW_R": 1,
+    "FOREARM_L": 1,
+    "FOREARM_R": 1,
+    "WRIST_L": 1,
+    "WRIST_R": 1,
+    "HAND_L": 1,
+    "HAND_R": 1,
+    "PELVIS": 1
+   },
+   "in_parts": []
+  },
+  {
+   "case": "head_top_exterior_near",
+   "p": [
+    "0",
+    "2084330127018922193/2000000000000000000",
+    "1/100"
+   ],
+   "expect_status": "OK",
+   "expect_cmp": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "combo_exterior_min_exact",
+   "piece_cmps": {
+    "HEAD": -1,
+    "NECK": 1,
+    "CLAV": 1,
+    "DELT_L": 1,
+    "DELT_R": 1,
+    "TORSO_SHELL": 1,
+    "TORSO_INNER": 1,
+    "ARM_UPPER_L": 1,
+    "ARM_UPPER_R": 1,
+    "ELBOW_L": 1,
+    "ELBOW_R": 1,
+    "FOREARM_L": 1,
+    "FOREARM_R": 1,
+    "WRIST_L": 1,
+    "WRIST_R": 1,
+    "HAND_L": 1,
+    "HAND_R": 1,
+    "PELVIS": 1
+   },
+   "in_parts": []
+  },
+  {
+   "case": "clav_side_exterior_near",
+   "p": [
+    "29/250",
+    "1043/2000",
+    "128330127018922193/2000000000000000000"
+   ],
+   "expect_status": "OK",
+   "expect_cmp": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "combo_exterior_min_exact",
+   "piece_cmps": {
+    "HEAD": 1,
+    "NECK": 1,
+    "CLAV": -1,
+    "DELT_L": 1,
+    "DELT_R": 1,
+    "TORSO_SHELL": 1,
+    "TORSO_INNER": 1,
+    "ARM_UPPER_L": 1,
+    "ARM_UPPER_R": 1,
+    "ELBOW_L": 1,
+    "ELBOW_R": 1,
+    "FOREARM_L": 1,
+    "FOREARM_R": 1,
+    "WRIST_L": 1,
+    "WRIST_R": 1,
+    "HAND_L": 1,
+    "HAND_R": 1,
+    "PELVIS": 1
+   },
+   "in_parts": []
+  },
+  {
+   "case": "wrist_L_boundary_point",
+   "p": [
+    "-221/1000",
+    "-41/500",
+    "3/50"
+   ],
+   "expect_status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "expect_cmp": null,
+   "status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "cmp": null,
+   "ok": true,
+   "method": "combo_fail_closed",
+   "piece_cmps": {
+    "HEAD": 1,
+    "NECK": 1,
+    "CLAV": 1,
+    "DELT_L": 1,
+    "DELT_R": 1,
+    "TORSO_SHELL": 1,
+    "TORSO_INNER": 1,
+    "ARM_UPPER_L": 1,
+    "ARM_UPPER_R": 1,
+    "ELBOW_L": 1,
+    "ELBOW_R": 1,
+    "FOREARM_L": -1,
+    "FOREARM_R": 1,
+    "WRIST_L": -1,
+    "WRIST_R": 1,
+    "HAND_L": 1,
+    "HAND_R": 1,
+    "PELVIS": 1
+   },
+   "in_parts": [
+    "FOREARM_L",
+    "WRIST_L"
+   ]
+  },
+  {
+   "case": "head_top_boundary_point",
+   "p": [
+    "0",
+    "26/25",
+    "1/100"
+   ],
+   "expect_status": "OK",
+   "expect_cmp": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "combo_boundary_shortcircuit",
+   "piece_cmps": {
+    "HEAD": -1,
+    "NECK": 1,
+    "CLAV": 1,
+    "DELT_L": 1,
+    "DELT_R": 1,
+    "TORSO_SHELL": 1,
+    "TORSO_INNER": 1,
+    "ARM_UPPER_L": 1,
+    "ARM_UPPER_R": 1,
+    "ELBOW_L": 1,
+    "ELBOW_R": 1,
+    "FOREARM_L": 1,
+    "FOREARM_R": 1,
+    "WRIST_L": 1,
+    "WRIST_R": 1,
+    "HAND_L": 1,
+    "HAND_R": 1,
+    "PELVIS": 1
+   },
+   "in_parts": [
+    "HEAD"
+   ]
+  },
+  {
+   "case": "wrist_surface_inside_hand_L",
+   "ok": true,
+   "note": "采样未找到 WRIST_L∩int(HAND_L) 重叠点（如实记录，非证明不存在）"
+  },
+  {
+   "case": "wrist_surface_inside_forearm_L",
+   "p": [
+    "-2833333333333333/10000000000000000",
+    "-3746446609406727/50000000000000000",
+    "11/250"
+   ],
+   "expect_status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "expect_cmp": null,
+   "status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "cmp": null,
+   "ok": true,
+   "method": "combo_fail_closed",
+   "bad_shortcircuit": false,
+   "piece_cmps": {
+    "HEAD": 1,
+    "NECK": 1,
+    "CLAV": 1,
+    "DELT_L": 1,
+    "DELT_R": 1,
+    "TORSO_SHELL": 1,
+    "TORSO_INNER": 1,
+    "ARM_UPPER_L": 1,
+    "ARM_UPPER_R": 1,
+    "ELBOW_L": 1,
+    "ELBOW_R": 1,
+    "FOREARM_L": -1,
+    "FOREARM_R": 1,
+    "WRIST_L": -1,
+    "WRIST_R": 1,
+    "HAND_L": 1,
+    "HAND_R": 1,
+    "PELVIS": 1
+   },
+   "in_parts": [
+    "FOREARM_L",
+    "WRIST_L"
+   ]
+  },
+  {
+   "case": "palm_interior_near_surface_L",
+   "p": [
+    "-63/250",
+    "-274330127018922193/3000000000000000000",
+    "17/250"
+   ],
+   "expect_status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "expect_cmp": null,
+   "status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "cmp": null,
+   "ok": true,
+   "method": "combo_part_fail_closed_relay"
+  },
+  {
+   "case": "cross_part_witness_check_fingertip_L",
+   "q": [
+    "-47/250",
+    "-67/250",
+    "19/250"
+   ],
+   "unoccluded_in_combo": true,
+   "ok": true,
+   "note": "部件层见证点对其余 17 部件复检（跨部件遮挡交互验证）"
+  }
+ ],
+ "v2_cross_checks": [
+  {
+   "case": "head_top_exterior_near",
+   "part": 1,
+   "old_status": "OK",
+   "old_cmp": -1,
+   "new_status": "OK",
+   "new_cmp": -1,
+   "relation": "agree"
+  },
+  {
+   "case": "clav_side_exterior_near",
+   "part": 3,
+   "old_status": "OK",
+   "old_cmp": -1,
+   "new_status": "OK",
+   "new_cmp": -1,
+   "relation": "agree"
+  },
+  {
+   "case": "palm_interior_near_surface_L",
+   "part": 16,
+   "old_status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "old_cmp": null,
+   "new_status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "new_cmp": null,
+   "relation": "both_unresolved"
+  },
+  {
+   "case": "fingertip_tie_L",
+   "part": 16,
+   "old_status": "OK",
+   "old_cmp": 0,
+   "new_status": "OK",
+   "new_cmp": 0,
+   "relation": "agree"
+  }
+ ],
+ "all_ok": true,
+ "all_xcheck_consistent": true
+}

@@ -1,0 +1,220 @@
+{
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "gaps": [
+  "GAP-CPLX-01 KKT 候选恢复（原型层）",
+  "GAP-CPLX-02 对称/接缝/极点/域限制（原型层）"
+ ],
+ "design": "隐式 KKT (jy,λ) 2D 细分+Krawczyk 主支（中心偏置 G）+ λ=rx²/rz² 特支 + 极点显式 + 接缝线性 λ* + 轴线 1D Sturm–Tarski（短轴 rx·J·s）；候选符号严格区间/精确有理；无 epsilon、无未证 tie",
+ "fixes_v2": [
+  "G 中心偏置 (x−c_x)/(z−c_z)（v1 遗漏，与极点 G=0 不相容已证）",
+  "Eq2 的 (y−py)·ry 系数 [ry(c_y−py), ry²]（v1 误写 ry）",
+  "axis_reduction 短轴 rx（v1/-02 §4 误用长轴 rz；-02 §4 'a>b 因 rx>rz' 与 rx=49/400=0.1225<rz=31/250=0.124 矛盾，作为 -02 文档缺陷如实上报）",
+  "kkt2 tiny-box 无存在性证书 → fail-closed（不作候选）",
+  "candidate 除零触碰（λ 框端点恰为 rx²/rz²）→ split_lam 协议 + Δ=0 精确置零",
+  "λ 充分界：|∇G|≥1 于 G=0（分段论证）⟹ |λ|≤|p−c|+2max(r) ≪ 2000"
+ ],
+ "battery": [
+  {
+   "case": "tie_pole_top",
+   "p": [
+    "0",
+    "1044330127018922193/1000000000000000000",
+    "1/100"
+   ],
+   "expect": 0,
+   "status": "OK",
+   "cmp": 0,
+   "ok": true,
+   "note": "p=极点顶+δ·e_y；jy∈[−1,1] ⟹ q_y≤pole_y 全局 ⟹ |p−q|≥δ 且等号唯一点（结构论证）"
+  },
+  {
+   "case": "near_tie_pole_top_above",
+   "p": [
+    "0",
+    "1095059507272808054712793/1048576000000000000000000",
+    "1/100"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "case": "near_tie_pole_top_below",
+   "p": [
+    "0",
+    "1095059507265178660181543/1048576000000000000000000",
+    "1/100"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "case": "tie_pole_bottom",
+   "p": [
+    "0",
+    "755669872981077807/1000000000000000000",
+    "1/100"
+   ],
+   "expect": 0,
+   "status": "OK",
+   "cmp": 0,
+   "ok": true,
+   "note": "p=极点底−δ·e_y；q_y≥pole_y 全局 ⟹ |p−q|≥δ"
+  },
+  {
+   "case": "near_tie_pole_bot_below",
+   "p": [
+    "0",
+    "792377292727191945287207/1048576000000000000000000",
+    "1/100"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "case": "near_tie_pole_bot_above",
+   "p": [
+    "0",
+    "792377292734821339818457/1048576000000000000000000",
+    "1/100"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "case": "generic_ext_near_xcheck",
+   "p": [
+    "3/20",
+    "9/10",
+    "7/100"
+   ],
+   "expect": "old_cmp=1",
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": "-02 交叉验证"
+  },
+  {
+   "case": "generic_far_xcheck",
+   "p": [
+    "2",
+    "2",
+    "2"
+   ],
+   "expect": "old_cmp=1",
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": "-02 交叉验证"
+  },
+  {
+   "case": "head_center_xcheck",
+   "p": [
+    "0",
+    "9/10",
+    "1/100"
+   ],
+   "expect": "old_cmp=1",
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": "-02 交叉验证"
+  },
+  {
+   "case": "spurious_point_xcheck",
+   "p": [
+    "0",
+    "111/100",
+    "1/100"
+   ],
+   "expect": "old_cmp=1",
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": "-02 交叉验证"
+  },
+  {
+   "case": "sym_plane_yz_xcheck",
+   "p": [
+    "0",
+    "1",
+    "7/100"
+   ],
+   "expect": "old_cmp=1",
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": "-02 交叉验证"
+  },
+  {
+   "case": "sym_plane_xy_xcheck",
+   "p": [
+    "3/20",
+    "19/20",
+    "1/100"
+   ],
+   "expect": "old_cmp=1",
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "note": "-02 交叉验证"
+  }
+ ],
+ "cross_validation_vs_round02": [
+  {
+   "case": "generic_ext_near",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "generic_far",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "head_center",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "spurious_point",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "sym_plane_yz",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "sym_plane_xy",
+   "old": "OK",
+   "old_cmp": 1,
+   "new_cmp": 1,
+   "agree": true
+  }
+ ],
+ "all_battery_ok": true,
+ "all_cross_ok": true
+}

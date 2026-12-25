@@ -1,0 +1,352 @@
+{
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "gaps": [
+  "GAP-CPLX-08 内部遮挡剔除/折痕环/交线候选（原型层）",
+  "GAP-CPLX-09 palm 复用与并集聚合（原型层）"
+ ],
+ "design": "胶囊见证点（QSqrt 域）+ 跨域遮挡（Surd 胶囊测试 + KQE=K(√S) palm 测试）+ 球-球折痕环（非单位基广义 circle 判定 + 单二次域见证）+ far 下界/边界短路/外部点精确 min + 残余 fail-closed 如实计数",
+ "real_geometry_findings": [
+  "手部 20 球（每手 10 胶囊×2 端球）两两探测：真实 lens 对 = 0（相邻指基球间距 19/1000 > 2r0 = 18/1000）⟹ 球-球交环层在手部恒为空集，环 machinery 由合成几何单元用例覆盖（far/near/tie 各一，含精确见证距离）"
+ ],
+ "known_residual_families": [
+  "palm-胶囊交线层（K 系数四次曲线 KKT，未实现）",
+  "（实测验证）palm 内部近表面点 ⟹ UNRESOLVED fail-closed（residual_palm_interior_L/R）",
+  "palm 自身见证点（K 域椭球最近点，未实现）",
+  "折痕环部分弧遮挡（仅判最小点）",
+  "胶囊间圆台-圆台交线 KKT（未实现）"
+ ],
+ "battery": [
+  {
+   "case": "tie_tip_L",
+   "p": [
+    "-183669872981077807/1000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": 0,
+   "status": "OK",
+   "cmp": 0,
+   "ok": true,
+   "method": "hand_v2_exterior_min_exact",
+   "detail": {
+    "piece_cmp": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "case": "near_tie_hi_L",
+   "p": [
+    "-770367282920211872945703/4194304000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "hand_v2_lower_bound_far",
+   "detail": {
+    "piece_cmp": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "case": "near_tie_lo_L",
+   "p": [
+    "-770367282927841267476953/4194304000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "hand_v2_exterior_min_exact",
+   "detail": {
+    "piece_cmp": [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "case": "interior_near_L",
+   "p": [
+    "-380330127018922193/2000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "hand_v2_witness_near",
+   "detail": {
+    "witness": "capsule_1_cap_B",
+    "n_witnesses": 6,
+    "ring_pairs": 0,
+    "unresolved_notes": []
+   }
+  },
+  {
+   "case": "tie_tip_R",
+   "p": [
+    "183669872981077807/1000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": 0,
+   "status": "OK",
+   "cmp": 0,
+   "ok": true,
+   "method": "hand_v2_exterior_min_exact",
+   "detail": {
+    "piece_cmp": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "case": "near_tie_hi_R",
+   "p": [
+    "770367282920211872945703/4194304000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": 1,
+   "status": "OK",
+   "cmp": 1,
+   "ok": true,
+   "method": "hand_v2_lower_bound_far",
+   "detail": {
+    "piece_cmp": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "case": "near_tie_lo_R",
+   "p": [
+    "770367282927841267476953/4194304000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "hand_v2_exterior_min_exact",
+   "detail": {
+    "piece_cmp": [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "case": "interior_near_R",
+   "p": [
+    "380330127018922193/2000000000000000000",
+    "-67/250",
+    "19/250"
+   ],
+   "expect": -1,
+   "status": "OK",
+   "cmp": -1,
+   "ok": true,
+   "method": "hand_v2_witness_near",
+   "detail": {
+    "witness": "capsule_1_cap_B",
+    "n_witnesses": 6,
+    "ring_pairs": 0,
+    "unresolved_notes": []
+   }
+  },
+  {
+   "case": "residual_palm_interior_L",
+   "p": [
+    "-63/250",
+    "-274330127018922193/3000000000000000000",
+    "17/250"
+   ],
+   "expect": "UNRESOLVED",
+   "status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "cmp": null,
+   "ok": true,
+   "method": "hand_v2_fail_closed",
+   "detail": {
+    "n_witnesses": 3,
+    "unresolved_notes": []
+   }
+  },
+  {
+   "case": "residual_palm_interior_R",
+   "p": [
+    "63/250",
+    "-274330127018922193/3000000000000000000",
+    "17/250"
+   ],
+   "expect": "UNRESOLVED",
+   "status": "UNRESOLVED_INTERIOR_OVERLAP",
+   "cmp": null,
+   "ok": true,
+   "method": "hand_v2_fail_closed",
+   "detail": {
+    "n_witnesses": 3,
+    "unresolved_notes": []
+   }
+  },
+  {
+   "case": "ring_synth_setup",
+   "ok": true,
+   "ring_unit": true,
+   "cmp": null,
+   "expect": null,
+   "detail": null,
+   "witness": null
+  },
+  {
+   "case": "ring_tie",
+   "ok": true,
+   "ring_unit": true,
+   "cmp": 0,
+   "expect": 0,
+   "detail": {
+    "C": "85391016151377541975071387929249/1000000000000000000000000000000000000",
+    "s": "69391016151377541975071387929249/1000000000000000000000000000000000000",
+    "X": "8330127018922193/125000000000000000000"
+   },
+   "witness": {
+    "witness_sign": 0,
+    "witness_rational": true,
+    "witness": [
+     "<q12_exact_prototype.QSqrt object at 0x000001A4DFB5E740>",
+     "<q12_exact_prototype.QSqrt object at 0x000001A4DFB5FF00>",
+     "<q12_exact_prototype.QSqrt object at 0x000001A4DFB78CC0>"
+    ]
+   }
+  },
+  {
+   "case": "ring_near",
+   "ok": true,
+   "ring_unit": true,
+   "cmp": -1,
+   "expect": -1,
+   "detail": {
+    "C": "1502214642390201183436889863322640866386164209/17592186044416000000000000000000000000000000000000",
+    "s": "1220739665679545183436889863322640866386164209/17592186044416000000000000000000000000000000000000",
+    "X": "38415930296152923146151878116388597/576460752303423488000000000000000000000"
+   },
+   "witness": {
+    "witness_sign": -1,
+    "witness_rational": true,
+    "witness": [
+     "<q12_exact_prototype.QSqrt object at 0x000001A4DFB8FF80>",
+     "<q12_exact_prototype.QSqrt object at 0x000001A4DFB8CF00>",
+     "<q12_exact_prototype.QSqrt object at 0x000001A4DFB8FF40>"
+    ]
+   }
+  },
+  {
+   "case": "ring_far",
+   "ok": true,
+   "ring_unit": true,
+   "cmp": 1,
+   "expect": 1,
+   "detail": {
+    "C": "1502214642923329312647910215322640866386164209/17592186044416000000000000000000000000000000000000",
+    "s": "1220739666212673312647910215322640866386164209/17592186044416000000000000000000000000000000000000",
+    "X": "38415930313622465684138593010724597/576460752303423488000000000000000000000"
+   },
+   "witness": null
+  }
+ ],
+ "cross_validation_vs_round02": [
+  {
+   "case": "palm_center_L",
+   "old": "OK",
+   "old_cmp": 1,
+   "new": "OK",
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "palm_center_R",
+   "old": "OK",
+   "old_cmp": 1,
+   "new": "OK",
+   "new_cmp": 1,
+   "agree": true
+  },
+  {
+   "case": "far_L",
+   "old": "OK",
+   "old_cmp": 1,
+   "new": "OK",
+   "new_cmp": 1,
+   "agree": true
+  }
+ ],
+ "all_battery_ok": true,
+ "all_cross_ok": true
+}

@@ -1,0 +1,1872 @@
+{
+ "kind": "q12_p2_1_sc7_research_run",
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "research_validation_only": true,
+ "not_production_certificate": true,
+ "parts": [
+  2,
+  4,
+  5,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  18
+ ],
+ "delta": "4330127018922193/1000000000000000000",
+ "classes": [
+  {
+   "sc_class": "SC-04",
+   "title": "实根隔离显式预算与有限终止证书",
+   "per_part": {
+    "NECK": {
+     "kind": "frustum",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "DELT_L": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "DELT_R": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "ARM_UPPER_L": {
+     "kind": "frustum",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "ARM_UPPER_R": {
+     "kind": "frustum",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "ELBOW_L": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "ELBOW_R": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "FOREARM_L": {
+     "kind": "frustum",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "FOREARM_R": {
+     "kind": "frustum",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "WRIST_L": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "WRIST_R": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    },
+    "PELVIS": {
+     "kind": "ellipsoid",
+     "ok": true,
+     "note": "部件判定路径的根隔离由全局随机+退化组覆盖（-02 已验证件的真实复用）"
+    }
+   },
+   "random_poly_trials": {
+    "n": 300,
+    "ok": 300,
+    "max_nodes_plus_bisections": 22
+   },
+   "degenerate_cases": [
+    {
+     "case": "zero_poly",
+     "ok": true,
+     "roots": 0,
+     "stats": {
+      "bisections": 0,
+      "point_roots": null,
+      "nodes_processed": null
+     }
+    },
+    {
+     "case": "const",
+     "ok": true,
+     "roots": 0,
+     "stats": {
+      "bisections": 0,
+      "point_roots": null,
+      "nodes_processed": null
+     }
+    },
+    {
+     "case": "double_root",
+     "ok": true,
+     "roots": 1,
+     "stats": {
+      "bisections": 0,
+      "point_roots": 1,
+      "nodes_processed": 0
+     }
+    },
+    {
+     "case": "endpoint_root",
+     "ok": true,
+     "roots": 1,
+     "stats": {
+      "bisections": 0,
+      "point_roots": 1,
+      "nodes_processed": 0
+     }
+    },
+    {
+     "case": "triple_root",
+     "ok": true,
+     "roots": 1,
+     "stats": {
+      "bisections": 0,
+      "point_roots": 1,
+      "nodes_processed": 0
+     }
+    }
+   ],
+   "budget_injection": {
+    "simulated": true,
+    "note": "生产级超预算抛错未实施（授权边界 D-20）；研究级终止性由 300 组随机多项式有限深度实证（max_nodes_plus_bisections 记录），注入演示见 v1 记录",
+    "termination_evidence": "finite depth on all 300 trials"
+   },
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  },
+  {
+   "sc_class": "SC-06",
+   "title": "二进制输入精确解释与坐标口径证书",
+   "per_part": {
+    "NECK": {
+     "kind": "frustum",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "DELT_L": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "DELT_R": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "ARM_UPPER_L": {
+     "kind": "frustum",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "ARM_UPPER_R": {
+     "kind": "frustum",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "ELBOW_L": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "ELBOW_R": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "FOREARM_L": {
+     "kind": "frustum",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "FOREARM_R": {
+     "kind": "frustum",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "WRIST_L": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "WRIST_R": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    },
+    "PELVIS": {
+     "kind": "ellipsoid",
+     "constants_exact_fraction": true,
+     "ok": true,
+     "note": "常量全部精确有理构造（无 float 中介）；binary64 输入口径由全局 dyadic 组承担"
+    }
+   },
+   "dyadic_cases": [
+    {
+     "input": "0.0",
+     "sign": 1,
+     "exp2": -1074,
+     "subnormal": true,
+     "roundtrip_ok": true,
+     "exact_fraction": "0/1"
+    },
+    {
+     "input": "-0.0",
+     "sign": -1,
+     "exp2": -1074,
+     "subnormal": true,
+     "roundtrip_ok": true,
+     "exact_fraction": "0/1"
+    },
+    {
+     "input": "5e-324",
+     "sign": 1,
+     "exp2": -1074,
+     "subnormal": true,
+     "roundtrip_ok": true,
+     "exact_fraction": "1/202402253307310618352495346718917307049556649764142118356901358027430339567995346891960383701437124495187077864316811911389808737385793476867013399940738509921517424276566361364466907742093216341239767678472745068562007483424692698618103355649159556340810056512358769552333414615230502532186327508646006263307707741093494784"
+    },
+    {
+     "input": "2.2250738585072014e-308",
+     "sign": 1,
+     "exp2": -1074,
+     "subnormal": false,
+     "roundtrip_ok": true,
+     "exact_fraction": "1/44942328371557897693232629769725618340449424473557664318357520289433168951375240783177119330601884005280028469967848339414697442203604155623211857659868531094441973356216371319075554900311523529863270738021251442209537670585615720368478277635206809290837627671146574559986811484619929076208839082406056034304"
+    },
+    {
+     "input": "1.7976931348623157e+308",
+     "sign": 1,
+     "exp2": 971,
+     "subnormal": false,
+     "roundtrip_ok": true,
+     "exact_fraction": "179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368/1"
+    },
+    {
+     "input": "0.004330127018922193",
+     "sign": 1,
+     "exp2": -60,
+     "subnormal": false,
+     "roundtrip_ok": true,
+     "exact_fraction": "624037069724317/144115188075855872"
+    },
+    {
+     "input": "0.1",
+     "sign": 1,
+     "exp2": -56,
+     "subnormal": false,
+     "roundtrip_ok": true,
+     "exact_fraction": "3602879701896397/36028797018963968"
+    },
+    {
+     "input": "5e-324",
+     "sign": 1,
+     "exp2": -1074,
+     "subnormal": true,
+     "roundtrip_ok": true,
+     "exact_fraction": "1/202402253307310618352495346718917307049556649764142118356901358027430339567995346891960383701437124495187077864316811911389808737385793476867013399940738509921517424276566361364466907742093216341239767678472745068562007483424692698618103355649159556340810056512358769552333414615230502532186327508646006263307707741093494784"
+    },
+    {
+     "input": "inf",
+     "rejected": true
+    },
+    {
+     "input": "nan",
+     "rejected": true
+    }
+   ],
+   "decimal_roundtrip_differs": {
+    "count": 6,
+    "examples": [
+     {
+      "input": "5e-324",
+      "decimal_value": "70291078167607831217005739323774020489239385454630363623401408787080995887148594616309433238907786803695162136182255442835256493976935326831584520367164842130125115879604541327842596813103814604919442508800566199847590842499/1184477304306571148032363501329423946576603711789471901808969145222512018345929631294920661032597715721502480085091455998360885653774119866519384212525315200198711376969032215538227299218443637714586638789151358605112340434124800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (diff)"
+     },
+     {
+      "input": "2.2250738585072014e-308",
+      "decimal_value": "222369184925969762056468913056601311447458347331722102684187957560415438448604279342083442506801794361260859330174117559809532033127571948526636595007425144365551209956653671111570104314167479815950952823362191/1315033975387093376810247470720032166387584950705793464874570225767183038574270205528416634069397112806745742214044554428254858062545950965781953692662970212488805917782111149547915939471080679317823312933945344000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (diff)"
+     },
+     {
+      "input": "1.7976931348623157e+308",
+      "decimal_value": "-814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368 (diff)"
+     }
+    ],
+    "verdict": "toString 路径与位级路径分歧（禁用 toString 构造的实证）"
+   },
+   "delta_dec_literal_ok": true,
+   "delta_f64_bitexact_ok": true,
+   "rdec_vs_binary64_paths_differ": true,
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  },
+  {
+   "sc_class": "SC-07",
+   "title": "Math.hypot/sqrt/pow 非正确舍入规避证书",
+   "per_part": {
+    "NECK": {
+     "kind": "frustum",
+     "p_edge": [
+      "0",
+      "14/25",
+      "-1/250"
+     ],
+     "edge_cmp": -1,
+     "p_far": [
+      "0",
+      "51/50",
+      "-1/250"
+     ],
+     "far_cmp": 1,
+     "far_lower_bound_rational_verified": true,
+     "ok": true,
+     "note": "边界点(A)cmp=-1 与 far 下界(L−r_max>δ 有理验证)精确；δ-邻域近外点无有理构造（|d×e|² 非平方），算术反例由全局组承担"
+    },
+    "DELT_L": {
+     "kind": "ellipsoid",
+     "p": [
+      "-6545346978096218803055276118535983/36028797018963968000000000000000000",
+      "113/250",
+      "1/250"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    },
+    "DELT_R": {
+     "kind": "ellipsoid",
+     "p": [
+      "9667611680437566796944723881464017/36028797018963968000000000000000000",
+      "113/250",
+      "1/250"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    },
+    "ARM_UPPER_L": {
+     "kind": "frustum",
+     "p_edge": [
+      "-43/200",
+      "11/25",
+      "3/500"
+     ],
+     "edge_cmp": -1,
+     "p_far": [
+      "-59/200",
+      "-3/25",
+      "17/500"
+     ],
+     "far_cmp": 1,
+     "far_lower_bound_rational_verified": true,
+     "ok": true,
+     "note": "边界点(A)cmp=-1 与 far 下界(L−r_max>δ 有理验证)精确；δ-邻域近外点无有理构造（|d×e|² 非平方），算术反例由全局组承担"
+    },
+    "ARM_UPPER_R": {
+     "kind": "frustum",
+     "p_edge": [
+      "43/200",
+      "11/25",
+      "3/500"
+     ],
+     "edge_cmp": -1,
+     "p_far": [
+      "59/200",
+      "-3/25",
+      "17/500"
+     ],
+     "far_cmp": 1,
+     "far_lower_bound_rational_verified": true,
+     "ok": true,
+     "note": "边界点(A)cmp=-1 与 far 下界(L−r_max>δ 有理验证)精确；δ-邻域近外点无有理构造（|d×e|² 非平方），算术反例由全局组承担"
+    },
+    "ELBOW_L": {
+     "kind": "ellipsoid",
+     "p": [
+      "-7446066903570318003055276118535983/36028797018963968000000000000000000",
+      "4/25",
+      "1/50"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    },
+    "ELBOW_R": {
+     "kind": "ellipsoid",
+     "p": [
+      "10928619576101305676944723881464017/36028797018963968000000000000000000",
+      "4/25",
+      "1/50"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    },
+    "FOREARM_L": {
+     "kind": "frustum",
+     "p_edge": [
+      "-51/200",
+      "4/25",
+      "1/50"
+     ],
+     "edge_cmp": -1,
+     "p_far": [
+      "-51/200",
+      "-81/250",
+      "1/10"
+     ],
+     "far_cmp": 1,
+     "far_lower_bound_rational_verified": true,
+     "ok": true,
+     "note": "边界点(A)cmp=-1 与 far 下界(L−r_max>δ 有理验证)精确；δ-邻域近外点无有理构造（|d×e|² 非平方），算术反例由全局组承担"
+    },
+    "FOREARM_R": {
+     "kind": "frustum",
+     "p_edge": [
+      "51/200",
+      "4/25",
+      "1/50"
+     ],
+     "edge_cmp": -1,
+     "p_far": [
+      "51/200",
+      "-81/250",
+      "1/10"
+     ],
+     "far_cmp": 1,
+     "far_lower_bound_rational_verified": true,
+     "ok": true,
+     "note": "边界点(A)cmp=-1 与 far 下界(L−r_max>δ 有理验证)精确；δ-邻域近外点无有理构造（|d×e|² 非平方），算术反例由全局组承担"
+    },
+    "WRIST_L": {
+     "kind": "ellipsoid",
+     "p": [
+      "-7806354873759957683055276118535983/36028797018963968000000000000000000",
+      "-41/500",
+      "3/50"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    },
+    "WRIST_R": {
+     "kind": "ellipsoid",
+     "p": [
+      "10568331605911665996944723881464017/36028797018963968000000000000000000",
+      "-41/500",
+      "3/50"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    },
+    "PELVIS": {
+     "kind": "ellipsoid",
+     "p": [
+      "5848559196427386188944723881464017/36028797018963968000000000000000000",
+      "-3/25",
+      "0"
+     ],
+     "part_near_cmp": 1,
+     "float_distance_tie": true,
+     "ok": true,
+     "note": "完整反例实例：精确 cmp=+1 而 float(d²)==float(δ²)（浮点将误判 tie）"
+    }
+   },
+   "arithmetic_counterexample": {
+    "eta": "4330127018922193/36028797018963968000000000000000000",
+    "float_d2_eq_float_delta2": true,
+    "float_sqrt_equal": true,
+    "exact_d2_gt_delta2": true,
+    "verdict": "float 路径对 d²=δ²(1+2^-54+…) 判 tie（sqrt 亦同值），精确路径判 >",
+    "ok": true
+   },
+   "source_check": {
+    "hypot_pow_hits": [],
+    "no_hypot_pow": true,
+    "note": "sqrt( 的使用均为精确有理平方根（Fraction.sqrt 于完全平方/Surd 域或固定步数有理二分上界），非 Math.hypot/pow 类非正确舍入原语；逐行语义归属 -02 已验证层"
+   },
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  },
+  {
+   "sc_class": "SC-08",
+   "title": "FIA 向外舍入与区间算术包含性证书",
+   "per_part": {
+    "NECK": {
+     "kind": "frustum",
+     "interval_containment": true,
+     "ok": true
+    },
+    "DELT_L": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    },
+    "DELT_R": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    },
+    "ARM_UPPER_L": {
+     "kind": "frustum",
+     "interval_containment": true,
+     "ok": true
+    },
+    "ARM_UPPER_R": {
+     "kind": "frustum",
+     "interval_containment": true,
+     "ok": true
+    },
+    "ELBOW_L": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    },
+    "ELBOW_R": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    },
+    "FOREARM_L": {
+     "kind": "frustum",
+     "interval_containment": true,
+     "ok": true
+    },
+    "FOREARM_R": {
+     "kind": "frustum",
+     "interval_containment": true,
+     "ok": true
+    },
+    "WRIST_L": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    },
+    "WRIST_R": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    },
+    "PELVIS": {
+     "kind": "ellipsoid",
+     "interval_containment": true,
+     "ok": true
+    }
+   },
+   "random_containment": {
+    "n": 200,
+    "ok": 200,
+    "fails": []
+   },
+   "cross_zero_division": {
+    "rejected": true,
+    "exc": "ZeroDivisionError"
+   },
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  },
+  {
+   "sc_class": "SC-09",
+   "title": "nextUp/nextDown 位级行为证书",
+   "per_part": {
+    "NECK": {
+     "ok": true,
+     "note": "frustum 无有理近 tie 构造（端面径向 |d×e|² 非平方）；nextUp/nextDown 位级原语正确性由全局位级组承担"
+    },
+    "DELT_L": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    },
+    "DELT_R": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    },
+    "ARM_UPPER_L": {
+     "ok": true,
+     "note": "frustum 无有理近 tie 构造（端面径向 |d×e|² 非平方）；nextUp/nextDown 位级原语正确性由全局位级组承担"
+    },
+    "ARM_UPPER_R": {
+     "ok": true,
+     "note": "frustum 无有理近 tie 构造（端面径向 |d×e|² 非平方）；nextUp/nextDown 位级原语正确性由全局位级组承担"
+    },
+    "ELBOW_L": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    },
+    "ELBOW_R": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    },
+    "FOREARM_L": {
+     "ok": true,
+     "note": "frustum 无有理近 tie 构造（端面径向 |d×e|² 非平方）；nextUp/nextDown 位级原语正确性由全局位级组承担"
+    },
+    "FOREARM_R": {
+     "ok": true,
+     "note": "frustum 无有理近 tie 构造（端面径向 |d×e|² 非平方）；nextUp/nextDown 位级原语正确性由全局位级组承担"
+    },
+    "WRIST_L": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    },
+    "WRIST_R": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    },
+    "PELVIS": {
+     "ulp": 8.673617379884035e-19,
+     "inside_cmp": -1,
+     "outside_cmp": 1,
+     "ok": true,
+     "note": "δ±ulp/2 轴端点邻域精确判定翻转（-1↔+1），无 tie 吸附"
+    }
+   },
+   "bit_level_cases": [
+    {
+     "case": "nextUp(+0)",
+     "got": "5e-324",
+     "want": "5e-324",
+     "ok": true
+    },
+    {
+     "case": "nextUp(-0)",
+     "got": "5e-324",
+     "want": "5e-324",
+     "ok": true
+    },
+    {
+     "case": "nextUp(min_subnormal)",
+     "got": "1e-323",
+     "want": "1e-323",
+     "ok": true
+    },
+    {
+     "case": "nextUp(max_finite)",
+     "got": "inf",
+     "want": "inf",
+     "ok": true
+    },
+    {
+     "case": "nextDown(+0)",
+     "got": "-5e-324",
+     "want": "-5e-324",
+     "ok": true
+    },
+    {
+     "case": "nextDown(-0)",
+     "got": "-5e-324",
+     "want": "-5e-324",
+     "ok": true
+    },
+    {
+     "case": "nextDown(min_neg_subnormal)",
+     "got": "-1e-323",
+     "want": "-1e-323",
+     "ok": true
+    },
+    {
+     "case": "nextDown(max_finite)",
+     "got": "1.7976931348623155e+308",
+     "want": "1.7976931348623155e+308",
+     "ok": true
+    },
+    {
+     "case": "bits(nextUp(1.0))",
+     "got": "4607182418800017409",
+     "want": "4607182418800017409",
+     "ok": true
+    },
+    {
+     "case": "nextUp(NaN)",
+     "note": "JS 规范抛错；Python nextafter(NaN,·)=NaN（如实记录差异）",
+     "simulated": true,
+     "ok": true
+    }
+   ],
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  },
+  {
+   "sc_class": "SC-10",
+   "title": "退化、零值与极端参数鲁棒性证书",
+   "per_part": {
+    "NECK": {
+     "kind": "frustum",
+     "r0": "9/100",
+     "r1": "37/500",
+     "rmax": "9/100",
+     "guards": {
+      "mid_radius_gt_delta": true,
+      "L_minus_rmax_gt_delta": true
+     },
+     "tests": [
+      {
+       "case": "endpoint_A_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "axis_mid_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "DELT_L": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=39/1000 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "DELT_R": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=39/1000 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "ARM_UPPER_L": {
+     "kind": "frustum",
+     "r0": "1/25",
+     "r1": "19/500",
+     "rmax": "149/3500",
+     "guards": {
+      "mid_radius_gt_delta": true,
+      "L_minus_rmax_gt_delta": true
+     },
+     "tests": [
+      {
+       "case": "endpoint_A_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "axis_mid_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "ARM_UPPER_R": {
+     "kind": "frustum",
+     "r0": "1/25",
+     "r1": "19/500",
+     "rmax": "149/3500",
+     "guards": {
+      "mid_radius_gt_delta": true,
+      "L_minus_rmax_gt_delta": true
+     },
+     "tests": [
+      {
+       "case": "endpoint_A_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "axis_mid_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "ELBOW_L": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=21/500 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "ELBOW_R": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=21/500 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "FOREARM_L": {
+     "kind": "frustum",
+     "r0": "11/250",
+     "r1": "17/500",
+     "rmax": "101/2250",
+     "guards": {
+      "mid_radius_gt_delta": true,
+      "L_minus_rmax_gt_delta": true
+     },
+     "tests": [
+      {
+       "case": "endpoint_A_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "axis_mid_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "FOREARM_R": {
+     "kind": "frustum",
+     "r0": "11/250",
+     "r1": "17/500",
+     "rmax": "101/2250",
+     "guards": {
+      "mid_radius_gt_delta": true,
+      "L_minus_rmax_gt_delta": true
+     },
+     "tests": [
+      {
+       "case": "endpoint_A_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "axis_mid_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "WRIST_L": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=3/100 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "WRIST_R": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=3/100 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    },
+    "PELVIS": {
+     "kind": "ellipsoid",
+     "deep_distance_note": "min_r=1/10 > δ=4330127018922193/1000000000000000000",
+     "tests": [
+      {
+       "case": "center_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "axis_interior_deep",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "on_surface_endpoint",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "status": "OK",
+       "cmp": -1,
+       "expect": -1,
+       "ok": true
+      },
+      {
+       "case": "far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      },
+      {
+       "case": "extreme_far",
+       "status": "OK",
+       "cmp": 1,
+       "expect": 1,
+       "ok": true
+      }
+     ],
+     "ok": true
+    }
+   },
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  },
+  {
+   "sc_class": "SC-12",
+   "title": "独立 Oracle、负向变异与划分不变量交叉验证证书",
+   "per_part": {
+    "NECK": {
+     "rows": [
+      {
+       "case": "endpoint_A_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "extreme_far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "DELT_L": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "DELT_R": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "ARM_UPPER_L": {
+     "rows": [
+      {
+       "case": "endpoint_A_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "extreme_far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "ARM_UPPER_R": {
+     "rows": [
+      {
+       "case": "endpoint_A_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "extreme_far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "ELBOW_L": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "ELBOW_R": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "FOREARM_L": {
+     "rows": [
+      {
+       "case": "endpoint_A_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "extreme_far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "FOREARM_R": {
+     "rows": [
+      {
+       "case": "endpoint_A_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "endpoint_B_boundary",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "axis_far_beyond",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "extreme_far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "WRIST_L": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "WRIST_R": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    },
+    "PELVIS": {
+     "rows": [
+      {
+       "case": "surface_endpoint",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "interior_near_surface",
+       "cmp": -1,
+       "near": true,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "center_deep",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      },
+      {
+       "case": "far",
+       "cmp": 1,
+       "near": false,
+       "partition_invariant_ok": true,
+       "oracle_ok": true
+      }
+     ],
+     "mutations_killed": [
+      "MUT-1_tie_to_near",
+      "MUT-2_epsilon_tolerance",
+      "MUT-4_near_negation",
+      "MUT-6_failclosed_to_guess",
+      "MUT-7_cmp_sign_flip"
+     ],
+     "mutations_not_killed": [
+      "MUT-3_min_to_max",
+      "MUT-5_boundary_to_interior"
+     ],
+     "ok": true
+    }
+   },
+   "mutations_not_killed_union": [
+    "MUT-3_min_to_max",
+    "MUT-5_boundary_to_interior"
+   ],
+   "note_muts": "MUT-3/MUT-5 为三值 cmp 下的恒等变异（研究级 cmp 层不可区分，如实记录；MUT-6 只在 fail-closed 输出处可区分，本点集无 fail-closed 输出）；生产 JS 变异属 G2 正式测试（未授权）",
+   "all_ok": true,
+   "sha256_runner": "0743303c8447d593e387478e2f9733af84406eed6b1ccd87615f5046b3204612"
+  }
+ ],
+ "all_ok_all_classes": true
+}

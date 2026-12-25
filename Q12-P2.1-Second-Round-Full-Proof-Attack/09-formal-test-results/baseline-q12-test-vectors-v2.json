@@ -1,0 +1,938 @@
+{
+ "version": "q12-test-vectors-v1.2-evaluated-integrity",
+ "status": "DESIGN ONLY NOT RUN",
+ "note": "All expected values are analytical/design; no runtime execution; r1.2 revises TV-GRID-07/08 EVALUATED cache integrity and gives TV-PELVIS-05 concrete numeric coordinates",
+ "vectors": [
+  {
+   "id": "TV-GRID-01",
+   "category": "dense_index",
+   "input": {
+    "cell": [
+     0,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "idx": 0,
+    "inverse": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "TV-GRID-02",
+   "category": "dense_index",
+   "input": {
+    "cell": [
+     199,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "idx": 199
+   }
+  },
+  {
+   "id": "TV-GRID-03",
+   "category": "dense_index",
+   "input": {
+    "cell": [
+     0,
+     1,
+     0
+    ]
+   },
+   "expected": {
+    "idx": 200
+   }
+  },
+  {
+   "id": "TV-GRID-04",
+   "category": "dense_index",
+   "input": {
+    "cell": [
+     0,
+     0,
+     1
+    ]
+   },
+   "expected": {
+    "idx": 60000
+   }
+  },
+  {
+   "id": "TV-GRID-05",
+   "category": "dense_index",
+   "input": {
+    "cell": [
+     199,
+     299,
+     119
+    ]
+   },
+   "expected": {
+    "idx": 7199999,
+    "inverse": [
+     199,
+     299,
+     119
+    ]
+   }
+  },
+  {
+   "id": "TV-GRID-06",
+   "category": "dense_clear",
+   "input": {
+    "voxelMask_initial": "zero-filled"
+   },
+   "expected": {
+    "all_entries": 0,
+    "EVALUATED_bit": 0,
+    "out_of_domain_never_indexed": true
+   }
+  },
+  {
+   "id": "TV-BOUND-01",
+   "category": "half_open_negative_floor",
+   "input": {
+    "p": [
+     -0.0025,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 99,
+    "domain_valid": 1
+   }
+  },
+  {
+   "id": "TV-BOUND-02",
+   "category": "half_open_boundary_next_cell",
+   "input": {
+    "p": [
+     0.0,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 100,
+    "domain_valid": 1
+   }
+  },
+  {
+   "id": "TV-BOUND-03",
+   "category": "half_open_boundary_next_cell",
+   "input": {
+    "p": [
+     -0.005,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 99,
+    "domain_valid": 1,
+    "note": "public boundary maps to next cell; not 98"
+   }
+  },
+  {
+   "id": "TV-BOUND-04",
+   "category": "float32_both_sides",
+   "input": {
+    "p": [
+     -0.005000000353902578,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 98,
+    "domain_valid": 1,
+    "note": "actual float32 predecessor below -0.005 maps 98; no epsilon"
+   }
+  },
+  {
+   "id": "TV-BOUND-05",
+   "category": "float32_both_sides",
+   "input": {
+    "p": [
+     -0.004999999888241291,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 99,
+    "domain_valid": 1,
+    "note": "nearest float32 above -0.005 maps 99; no epsilon"
+   }
+  },
+  {
+   "id": "TV-BOUND-06",
+   "category": "out_of_domain_negative",
+   "input": {
+    "p": [
+     -0.505,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "domain_valid": 0,
+    "linear_index": -1,
+    "ix_ieee_double_floor": -2,
+    "note": "out of domain; no grid access; exact ix not used"
+   }
+  },
+  {
+   "id": "TV-BOUND-07",
+   "category": "out_of_domain_upper_exclusive",
+   "input": {
+    "p": [
+     0.5,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "domain_valid": 0,
+    "linear_index": -1,
+    "ix": 200
+   }
+  },
+  {
+   "id": "TV-BOUND-08",
+   "category": "out_of_domain_upper_exclusive",
+   "input": {
+    "p": [
+     0,
+     1.1,
+     0
+    ]
+   },
+   "expected": {
+    "domain_valid": 0,
+    "linear_index": -1,
+    "iy": 300
+   }
+  },
+  {
+   "id": "TV-BOUND-09",
+   "category": "out_of_domain_upper_exclusive",
+   "input": {
+    "p": [
+     0,
+     0,
+     0.3
+    ]
+   },
+   "expected": {
+    "domain_valid": 0,
+    "linear_index": -1,
+    "iz": 120
+   }
+  },
+  {
+   "id": "TV-BOUND-10",
+   "category": "exact_boundary_zero_subnormal",
+   "input": {
+    "p": [
+     1.401298464324817e-45,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 100,
+    "domain_valid": 1
+   }
+  },
+  {
+   "id": "TV-BOUND-11",
+   "category": "exact_boundary_zero_subnormal",
+   "input": {
+    "p": [
+     -1.401298464324817e-45,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "ix": 99,
+    "domain_valid": 1
+   }
+  },
+  {
+   "id": "TV-GUARD-01",
+   "category": "guarded_closed",
+   "input": {
+    "boundary_guard_enabled": true
+   },
+   "expected": {
+    "error": "E_GUARDED_DISABLED",
+    "no_output": true
+   }
+  },
+  {
+   "id": "TV-NEAR-01",
+   "category": "near_boundary_diagnostic",
+   "input": {
+    "synthetic_sphere_radius": 1.0,
+    "p": [
+     0.9956698729810778,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "member": true,
+    "near_boundary": false,
+    "mask_unchanged": true
+   },
+   "baseline_v2_note": "Owner 基线#5 裁定 near_boundary=false；数学依据：binary64 口径下 d=1−p_exact 与 δ_F64 的精确差 = +3/144115188075855872 ≈ +2.08e-17 > 0，|sdf|=d>bandU ⟹ false（非 tie 规则）"
+  },
+  {
+   "id": "TV-NEAR-02",
+   "category": "near_boundary_diagnostic",
+   "input": {
+    "synthetic_sphere_radius": 1.0,
+    "p": [
+     1.0043301280189223,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "member": false,
+    "near_boundary": false,
+    "mask_unchanged": true
+   }
+  },
+  {
+   "id": "TV-DEG-01",
+   "category": "degenerate_nan_inf",
+   "input": {
+    "p": [
+     null,
+     0,
+     0
+    ]
+   },
+   "expected": {
+    "error": "E_INVALID_COORD",
+    "no_grid_write": true
+   }
+  },
+  {
+   "id": "TV-DEG-02",
+   "category": "degenerate_empty_set",
+   "input": {
+    "N": 0
+   },
+   "expected": {
+    "out_of_domain_rate": null,
+    "domain_coverage": null,
+    "coverage_status": "NOT_EVALUABLE_EMPTY_SCOPE",
+    "geom_coverage_all": null,
+    "geom_coverage_status": "NOT_EVALUABLE_EMPTY_SCOPE"
+   }
+  },
+  {
+   "id": "TV-DEG-03",
+   "category": "degenerate_contact",
+   "input": {
+    "two_closed_spheres": {
+     "centers": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       0
+      ]
+     ],
+     "radius": 1.0
+    }
+   },
+   "expected": {
+    "classification": "CONTACT",
+    "signed_gap_u": 0.0,
+    "pen_depth_u": 0.0,
+    "no_epsilon": true
+   }
+  },
+  {
+   "id": "TV-DEG-04",
+   "category": "degenerate_zero_thickness_surface",
+   "input": {
+    "region": "zero-thickness disk at y=0 radius 1"
+   },
+   "expected": {
+    "interior": "empty",
+    "boundary_membership": true,
+    "pen_depth_u": 0.0,
+    "no_nan": true
+   }
+  },
+  {
+   "id": "TV-DEG-05",
+   "category": "degenerate_identical_surfaces",
+   "input": {
+    "two_identical_disks": "y=0 radius 1"
+   },
+   "expected": {
+    "classification": "CONTACT",
+    "pen_depth_u": 0.0,
+    "deterministic": true
+   }
+  },
+  {
+   "id": "TV-DEG-06",
+   "category": "degenerate_tie_at_threshold",
+   "input": {
+    "head_neck_embed_u": "0.03 exact decimal"
+   },
+   "expected": {
+    "verdict": "PASS",
+    "rule": "embed>=required_min_u; >= true at exact tie; no epsilon"
+   }
+  },
+  {
+   "id": "TV-PELVIS-01",
+   "category": "pelvis_double_bit",
+   "input": {
+    "cell": [
+     98,
+     51,
+     43
+    ],
+    "center": [
+     -0.0075,
+     -0.1425,
+     -0.0825
+    ]
+   },
+   "expected": {
+    "in_TORSO_INNER": true,
+    "in_PELVIS": true,
+    "mask_hex": "0x00020040",
+    "primary_geom": 7,
+    "particle_status": 1,
+    "note": "double-bit inner+PELVIS; not shell",
+    "part_id": 18,
+    "bit_position": 17,
+    "mask_bit_hex": "0x00020000"
+   }
+  },
+  {
+   "id": "TV-PELVIS-02",
+   "category": "pelvis_double_bit",
+   "input": {
+    "cell": [
+     98,
+     54,
+     40
+    ],
+    "center": [
+     -0.0075,
+     -0.1275,
+     -0.0975
+    ]
+   },
+   "expected": {
+    "in_TORSO_SHELL": true,
+    "in_PELVIS": true,
+    "mask_hex": "0x00020020",
+    "primary_geom": 6,
+    "note": "double-bit shell+PELVIS under N-1; not inner",
+    "part_id": 18,
+    "bit_position": 17,
+    "mask_bit_hex": "0x00020000"
+   }
+  },
+  {
+   "id": "TV-PELVIS-03",
+   "category": "pelvis_only_outside_torso",
+   "input": {
+    "cell": [
+     96,
+     52,
+     39
+    ],
+    "center": [
+     -0.0175,
+     -0.1375,
+     -0.1025
+    ]
+   },
+   "expected": {
+    "in_PELVIS": true,
+    "in_TORSO_INNER": false,
+    "in_TORSO_SHELL": false,
+    "mask_hex": "0x00020000",
+    "primary_geom": 18,
+    "note": "PELVIS independent ellipsoid outside torso",
+    "part_id": 18,
+    "bit_position": 17,
+    "mask_bit_hex": "0x00020000"
+   }
+  },
+  {
+   "id": "TV-PELVIS-04",
+   "category": "torso_shell_inner_exclusive",
+   "input": {
+    "any_cell_center": true
+   },
+   "expected": {
+    "assert": "((mask & 0x60) != 0x60) for all cells; shell bit6 and inner bit7 never both set under N-1"
+   }
+  },
+  {
+   "id": "TV-CLAV-01",
+   "category": "clav_inner_allowed_double_bit",
+   "input": {
+    "cell": [
+     132,
+     170,
+     52
+    ],
+    "center": [
+     0.1625,
+     0.4525,
+     -0.0375
+    ]
+   },
+   "expected": {
+    "in_CLAV": true,
+    "in_TORSO_INNER": true,
+    "mask_hex": "0x00000044",
+    "primary_geom": 3,
+    "note": "ALLOWED double-bit CLAV+TORSO_INNER under N-1"
+   }
+  },
+  {
+   "id": "TV-SUB-01",
+   "category": "subregion_glow_diagnostic",
+   "input": {
+    "point": "tip+(0,-0.002,0.002)+(0.010,0,0) outside solid finger capsule but inside glow envelope"
+   },
+   "expected": {
+    "HAND_bit": false,
+    "diagnostic_fingertip_glow": true,
+    "note": "diagnostic_only must not set parent bit"
+   }
+  },
+  {
+   "id": "TV-SUB-02",
+   "category": "subregion_parent_union",
+   "input": {
+    "cell_centers": "all domain cells"
+   },
+   "expected": {
+    "assert": "HAND bit set iff center in palm solid OR finger solid capsules OR thumb solid capsules; not from glow-only envelope",
+    "HAND_L": {
+     "part_id": 16,
+     "bit_position": 15,
+     "mask_bit_hex": "0x00008000"
+    },
+    "HAND_R": {
+     "part_id": 17,
+     "bit_position": 16,
+     "mask_bit_hex": "0x00010000"
+    }
+   }
+  },
+  {
+   "id": "TV-THRESH-01",
+   "category": "head_neck_verdict",
+   "input": {
+    "HEAD_y": [
+     0.76,
+     1.04
+    ],
+    "NECK_y": [
+     0.56,
+     0.79
+    ]
+   },
+   "expected": {
+    "embed_u": 0.03,
+    "required_min_u": 0.03,
+    "verdict": "PASS",
+    "pass": true
+   }
+  },
+  {
+   "id": "TV-THRESH-02",
+   "category": "unapproved_mco_no_pass",
+   "input": {
+    "pair": "NECK–CLAV",
+    "embed_u": 0.031
+   },
+   "expected": {
+    "required_min_u_candidate": 0.03,
+    "approval_status": "REFERENCED_PENDING_APPROVAL",
+    "verdict": "pending",
+    "pass": null
+   }
+  },
+  {
+   "id": "TV-THRESH-03",
+   "category": "shoulder_unapproved_no_pass",
+   "input": {
+    "pair": "CLAV–ARM_UPPER_L",
+    "pen_depth_u": 0.05
+   },
+   "expected": {
+    "candidate_max_pen_depth_u": 0.07,
+    "approval_status": "CANDIDATE_PENDING_PER_PAIR_APPROVAL",
+    "verdict": "pending",
+    "pass": null
+   }
+  },
+  {
+   "id": "TV-GRID-07",
+   "category": "evaluated_cache_lifecycle",
+   "input": {
+    "cell": [
+     98,
+     51,
+     43
+    ],
+    "steps": [
+     "first visit: voxelMask=0x00000000 (EVALUATED=0, semantic=0) -> compute 18 predicates, local m, single store",
+     "second visit: voxelMask=0x80020040 (EVALUATED=1, PELVIS+INNER) -> legal cache hit, no predicate recompute",
+     "end run -> discard; reuse requires fill(0)",
+     "rule_version change -> allocate zero-filled new array; no cache reuse",
+     "corrupt reserved bit -> E_CORRUPT_VOXEL_MASK; reject geometry result"
+    ]
+   },
+   "expected": {
+    "first_visit": {
+     "input_hex": "0x00000000",
+     "action": "first_compute_allowed",
+     "computed_m_hex": "0x00020040",
+     "write_once_hex": "0x80020040"
+    },
+    "second_visit": {
+     "input_hex": "0x80020040",
+     "action": "legal_cache_hit",
+     "m_hex": "0x00020040",
+     "recompute": false
+    },
+    "after_fill0": {
+     "voxelMask_hex": "0x00000000",
+     "all_entries_zero_including_evaluated": true
+    },
+    "rule_version_change": {
+     "cache_reuse": false,
+     "allocate_zero_filled": true
+    },
+    "semantic_hash": "unchanged by EVALUATED",
+    "error_on_reserved": "E_CORRUPT_VOXEL_MASK"
+   }
+  },
+  {
+   "id": "TV-GRID-08",
+   "category": "evaluated_cache_integrity",
+   "input": {
+    "check_order": [
+     "1 reserved bits 18..30 nonzero -> E_CORRUPT_VOXEL_MASK",
+     "2 EVALUATED=0 & semantic!=0 -> E_CORRUPT_VOXEL_MASK (no silent overwrite)",
+     "3 EVALUATED=0 & semantic=0 -> first compute allowed",
+     "4 EVALUATED=1 -> extract semantic; semantic=0 legal; SHELL&INNER both -> E_CORRUPT_VOXEL_MASK; else legal hit no recompute"
+    ],
+    "cases": [
+     {
+      "case": "reserved_set_eval1",
+      "voxelMask_hex": "0x80040000"
+     },
+     {
+      "case": "reserved_set_eval0",
+      "voxelMask_hex": "0x00040000"
+     },
+     {
+      "case": "unset_with_body",
+      "voxelMask_hex": "0x00000040"
+     },
+     {
+      "case": "hit_zero",
+      "voxelMask_hex": "0x80000000"
+     },
+     {
+      "case": "hit_shell_only",
+      "voxelMask_hex": "0x80000020"
+     },
+     {
+      "case": "hit_inner_only",
+      "voxelMask_hex": "0x80000040"
+     },
+     {
+      "case": "hit_shell_inner_both",
+      "voxelMask_hex": "0x80000060"
+     },
+     {
+      "case": "hit_pelvis_inner",
+      "voxelMask_hex": "0x80020040"
+     },
+     {
+      "case": "hit_handl_shell",
+      "voxelMask_hex": "0x80008020"
+     },
+     {
+      "case": "first_compute_zero",
+      "voxelMask_hex": "0x00000000"
+     }
+    ]
+   },
+   "expected": {
+    "reserved_set_eval1": {
+     "input_hex": "0x80040000",
+     "error": "E_CORRUPT_VOXEL_MASK",
+     "geometry_result": false
+    },
+    "reserved_set_eval0": {
+     "input_hex": "0x00040000",
+     "error": "E_CORRUPT_VOXEL_MASK",
+     "geometry_result": false
+    },
+    "unset_with_body": {
+     "input_hex": "0x00000040",
+     "error": "E_CORRUPT_VOXEL_MASK",
+     "silent_overwrite": false,
+     "geometry_result": false
+    },
+    "hit_zero": {
+     "input_hex": "0x80000000",
+     "action": "legal_cache_hit",
+     "m_hex": "0x00000000",
+     "recompute": false,
+     "geom_mask_hex": "0x00000000",
+     "primary": 255,
+     "particle_status": 2
+    },
+    "hit_shell_only": {
+     "input_hex": "0x80000020",
+     "action": "legal_cache_hit",
+     "m_hex": "0x00000020",
+     "recompute": false,
+     "geom_mask_hex": "0x00000020",
+     "primary": 6,
+     "particle_status": 1
+    },
+    "hit_inner_only": {
+     "input_hex": "0x80000040",
+     "action": "legal_cache_hit",
+     "m_hex": "0x00000040",
+     "recompute": false,
+     "geom_mask_hex": "0x00000040",
+     "primary": 7,
+     "particle_status": 1
+    },
+    "hit_shell_inner_both": {
+     "input_hex": "0x80000060",
+     "error": "E_CORRUPT_VOXEL_MASK",
+     "geometry_result": false
+    },
+    "hit_pelvis_inner": {
+     "input_hex": "0x80020040",
+     "action": "legal_cache_hit",
+     "m_hex": "0x00020040",
+     "recompute": false,
+     "geom_mask_hex": "0x00020040",
+     "primary": 7,
+     "particle_status": 1
+    },
+    "hit_handl_shell": {
+     "input_hex": "0x80008020",
+     "action": "legal_cache_hit",
+     "m_hex": "0x00008020",
+     "recompute": false,
+     "geom_mask_hex": "0x00008020",
+     "primary": 6,
+     "particle_status": 1
+    },
+    "first_compute_zero": {
+     "input_hex": "0x00000000",
+     "action": "first_compute_allowed",
+     "write_formula": "(m|EVALUATED)>>>0",
+     "recompute": true
+    }
+   }
+  },
+  {
+   "id": "TV-PELVIS-05",
+   "category": "pelvis_geometry_boundary_degenerate",
+   "input": {
+    "center": [
+     0,
+     -0.12,
+     0
+    ],
+    "radii": [
+     0.158,
+     0.1,
+     0.105
+    ],
+    "points": [
+     {
+      "label": "boundary_q_eq_1",
+      "p": [
+       0.158,
+       -0.12,
+       0
+      ]
+     },
+     {
+      "label": "inside_center_q_eq_0",
+      "p": [
+       0,
+       -0.12,
+       0
+      ]
+     },
+     {
+      "label": "outside_q_gt_1",
+      "p": [
+       0.2,
+       -0.12,
+       0
+      ]
+     }
+    ],
+    "degenerate": {
+     "rx": 0.0
+    }
+   },
+   "expected": {
+    "boundary_q_eq_1": {
+     "q": 1.0,
+     "inside": true,
+     "boundary_included": true
+    },
+    "inside_center_q_eq_0": {
+     "q": 0.0,
+     "inside": true
+    },
+    "outside_q_gt_1": {
+     "q": "(0.200/0.158)^2 > 1",
+     "inside": false
+    },
+    "degenerate_rx_0": {
+     "error": "E_INVALID_GEOMETRY"
+    },
+    "no_nan": true,
+    "no_epsilon": true
+   }
+  },
+  {
+   "id": "TV-THRESH-04",
+   "category": "head_neck_interval_extraction",
+   "input": {
+    "HEAD": {
+     "y": [
+      0.76,
+      1.04
+     ],
+     "interval_count": 1
+    },
+    "NECK": {
+     "y": [
+      0.56,
+      0.79
+     ],
+     "interval_count": 1
+    },
+    "axis": "+y",
+    "space": "generation world u"
+   },
+   "expected": {
+    "HEAD_intervals": [
+     [
+      0.76,
+      1.04
+     ]
+    ],
+    "NECK_intervals": [
+     [
+      0.56,
+      0.79
+     ]
+    ],
+    "embed_u": 0.03,
+    "required_min_u": 0.03,
+    "verdict": "PASS",
+    "pass": true
+   }
+  },
+  {
+   "id": "TV-THRESH-05",
+   "category": "head_neck_discontinuous_intervals",
+   "input": {
+    "synthetic_region_intervals": "[[0.560,0.600],[0.700,0.790]]"
+   },
+   "expected": {
+    "merged_interval_count": 2,
+    "reason": "MULTIPLE_DISJOINT_AXIAL_INTERVALS",
+    "verdict": "PENDING_DEGENERATE",
+    "pass": null,
+    "must_not_use_global_minmax": true
+   }
+  },
+  {
+   "id": "TV-THRESH-06",
+   "category": "head_neck_invalid_geometry",
+   "input": {
+    "cases": [
+     "NECK axis zero length",
+     "radius<=0",
+     "nonfinite center/radius",
+     "empty region"
+    ]
+   },
+   "expected": {
+    "error": "E_INVALID_GEOMETRY",
+    "verdict": "PENDING_DEGENERATE",
+    "pass": null,
+    "no_pass": true,
+    "no_silent_fail": true
+   }
+  }
+ ],
+ "revision": {
+  "revision_id": "q12-engineering-readiness-r1.2-evaluated-integrity",
+  "revision_date": "2026-12-23",
+  "baseline_package": "q12-engineering-readiness-r1.1-gpt-review-01",
+  "preserved_versions": [
+   "q12-engineering-readiness-r1",
+   "q12-engineering-readiness-r1.1-gpt-review-01"
+  ],
+  "trigger": "Q-12 r1.1 终审修订单：EVALUATED 缓存完整性",
+  "scope": "仅修订 EVALUATED 缓存状态合法性、异常处理顺序及对应测试（含非阻断建议 TV-PELVIS-05 数值化）；不改变 Owner 决策、几何、阈值、指标、关系终局或网格参数；不重开22项Owner选择",
+  "status": "DESIGN_ONLY_NOT_IMPLEMENTED_NOT_RUN_NOT_VERIFIED"
+ },
+ "baseline_v2": {
+  "derived_from": "q12-engineering-readiness-r1.2-evaluated-integrity/q12-test-vectors.json",
+  "frozen_source_sha256": "b796fa53e57dd581daee5e3d5b0e94f6e7c287d008497459645e5ba7afb79dbf",
+  "authorization": "Owner 基线#5：TV-NEAR-01 near_boundary=false（TV-NEAR-02 仍 false；member/mask_unchanged 不变）",
+  "changed_vectors": [
+   {
+    "id": "TV-NEAR-01",
+    "field": "expected.near_boundary",
+    "frozen": true,
+    "v2": false
+   }
+  ],
+  "all_other_vectors_unchanged": true,
+  "purpose": "供本轮新建正式测试 runner（formal-runner-v2.mjs）读取期望值；冻结包原字节未改动"
+ }
+}

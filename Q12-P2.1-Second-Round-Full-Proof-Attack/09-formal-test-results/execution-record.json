@@ -1,0 +1,524 @@
+{
+ "kind": "q12_p3b_formal_runner_v2_execution_record",
+ "task": "Q12-P2.1-SECOND-ROUND-FULL-PROOF-ATTACK-03",
+ "runner": "09-formal-test-results/formal-runner-v2.mjs（本轮新建；冻结 runner tests/q12/run_phase1_tests.mjs 未改动）",
+ "baseline": {
+  "file": "09-formal-test-results/baseline-q12-test-vectors-v2.json",
+  "sha256": "6709180769b7a795a95052071c66b92896326ba000020416ca0dd45e234a9a87",
+  "frozen_source_sha256": "b796fa53e57dd581daee5e3d5b0e94f6e7c287d008497459645e5ba7afb79dbf",
+  "authorization": "Owner 基线#5：TV-NEAR-01 near_boundary=false（TV-NEAR-02 仍 false；member/mask_unchanged 不变）",
+  "expectation_source_rule": "期望值一律从本基线 JSON 读取（禁硬编码）"
+ },
+ "production_modules_sha256": {
+  "ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+  "regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+  "denseGrid.js": "10588c92e46cdb2001e2eef13e058fd1ac0480ba9ef3d2904d5cb265c6a21f0a",
+  "hash.js": "8e5d136522bbf65eb081006a2998af76a05d621b9b78369cf13ed3d0f5624657"
+ },
+ "node_version": "v24.24.0",
+ "summary": {
+  "total": 42,
+  "pass": 30,
+  "fail": 0,
+  "skip": 12
+ },
+ "g_real_body_audit": {
+  "status": "NOT-RUN",
+  "reason": "D-20 未授权（生产实现/正式生产测试无授权）；G-P2F-PROOF 硬门前不得运行",
+  "blocking_record": true
+ },
+ "results": [
+  {
+   "id": "TV-GRID-01",
+   "category": "dense_index",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "idx": 0,
+     "inverse": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "TV-GRID-02",
+   "category": "dense_index",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "idx": 199
+    }
+   }
+  },
+  {
+   "id": "TV-GRID-03",
+   "category": "dense_index",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "idx": 200
+    }
+   }
+  },
+  {
+   "id": "TV-GRID-04",
+   "category": "dense_index",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "idx": 60000
+    }
+   }
+  },
+  {
+   "id": "TV-GRID-05",
+   "category": "dense_index",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "idx": 7199999,
+     "inverse": [
+      199,
+      299,
+      119
+     ]
+    }
+   }
+  },
+  {
+   "id": "TV-GRID-06",
+   "category": "dense_clear",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "all_entries": 0,
+     "EVALUATED_bit": 0,
+     "out_of_domain_never_indexed": true
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-01",
+   "category": "half_open_negative_floor",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 99,
+     "domain_valid": 1,
+     "linear_index": 3616099,
+     "ix_ieee_double_floor": 99
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-02",
+   "category": "half_open_boundary_next_cell",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 100,
+     "domain_valid": 1,
+     "linear_index": 3616100,
+     "ix_ieee_double_floor": 100
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-03",
+   "category": "half_open_boundary_next_cell",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 99,
+     "domain_valid": 1,
+     "linear_index": 3616099,
+     "ix_ieee_double_floor": 99
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-04",
+   "category": "float32_both_sides",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 98,
+     "domain_valid": 1,
+     "linear_index": 3616098,
+     "ix_ieee_double_floor": 98
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-05",
+   "category": "float32_both_sides",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 99,
+     "domain_valid": 1,
+     "linear_index": 3616099,
+     "ix_ieee_double_floor": 99
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-06",
+   "category": "out_of_domain_negative",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": -1,
+     "domain_valid": 0,
+     "linear_index": -1,
+     "ix_ieee_double_floor": -2
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-07",
+   "category": "out_of_domain_upper_exclusive",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 200,
+     "domain_valid": 0,
+     "linear_index": -1,
+     "ix_ieee_double_floor": 200
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-08",
+   "category": "out_of_domain_upper_exclusive",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 100,
+     "domain_valid": 0,
+     "linear_index": -1,
+     "ix_ieee_double_floor": 100
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-09",
+   "category": "out_of_domain_upper_exclusive",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 100,
+     "domain_valid": 0,
+     "linear_index": -1,
+     "ix_ieee_double_floor": 100
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-10",
+   "category": "exact_boundary_zero_subnormal",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 100,
+     "domain_valid": 1,
+     "linear_index": 3616100,
+     "ix_ieee_double_floor": 100
+    }
+   }
+  },
+  {
+   "id": "TV-BOUND-11",
+   "category": "exact_boundary_zero_subnormal",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "ix": 99,
+     "domain_valid": 1,
+     "linear_index": 3616099,
+     "ix_ieee_double_floor": 100
+    }
+   }
+  },
+  {
+   "id": "TV-GUARD-01",
+   "category": "guarded_closed",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "thrown": true
+    }
+   }
+  },
+  {
+   "id": "TV-NEAR-01",
+   "category": "near_boundary_diagnostic",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "member": true,
+     "near_boundary": false,
+     "mask_unchanged": true,
+     "sdf": -0.004330127018922214
+    }
+   }
+  },
+  {
+   "id": "TV-NEAR-02",
+   "category": "near_boundary_diagnostic",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "member": false,
+     "near_boundary": false,
+     "mask_unchanged": true,
+     "sdf": 0.004330128018922297
+    }
+   }
+  },
+  {
+   "id": "TV-DEG-01",
+   "category": "degenerate_nan_inf",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "thrown": true
+    }
+   }
+  },
+  {
+   "id": "TV-DEG-02",
+   "category": "degenerate_empty_set",
+   "status": "SKIP",
+   "detail": {
+    "note": "summarizeAttribution 空集语义的生产映射需 attributeDense 全链路；本轮未授权运行全链路归批"
+   }
+  },
+  {
+   "id": "TV-DEG-03",
+   "category": "degenerate_contact",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "classification": "CONTACT",
+     "signed_gap_u": 0,
+     "pen_depth_u": 0,
+     "no_epsilon": true
+    }
+   }
+  },
+  {
+   "id": "TV-DEG-04",
+   "category": "degenerate_zero_thickness_surface",
+   "status": "SKIP",
+   "detail": {
+    "note": "makeZeroThicknessDisk 的关系语义（interior empty/boundary membership）需 disk 对象 API 级验证面，本轮未验证"
+   }
+  },
+  {
+   "id": "TV-DEG-05",
+   "category": "degenerate_identical_surfaces",
+   "status": "SKIP",
+   "detail": {
+    "note": "两相同 disk 关系无生产函数映射（spherePairRelation 仅球）"
+   }
+  },
+  {
+   "id": "TV-DEG-06",
+   "category": "degenerate_tie_at_threshold",
+   "status": "SKIP",
+   "detail": {
+    "note": "阈值 tie 语义经 headNeckEvaluateIntervals 的 >= PASS 已由 TV-THRESH-01 路径覆盖；本向量输入为描述性（'0.03 exact decimal'），无可执行参数"
+   }
+  },
+  {
+   "id": "TV-PELVIS-01",
+   "category": "pelvis_double_bit",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "in_TORSO_INNER": true,
+     "in_PELVIS": true,
+     "mask_hex": "0x00020040",
+     "primary_geom": 7,
+     "part_id": 18,
+     "bit_position": 17,
+     "mask_bit_hex": "0x00020000"
+    }
+   }
+  },
+  {
+   "id": "TV-PELVIS-02",
+   "category": "pelvis_double_bit",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "in_TORSO_SHELL": true,
+     "in_PELVIS": true,
+     "mask_hex": "0x00020020",
+     "primary_geom": 6,
+     "part_id": 18,
+     "bit_position": 17,
+     "mask_bit_hex": "0x00020000"
+    }
+   }
+  },
+  {
+   "id": "TV-PELVIS-03",
+   "category": "pelvis_only_outside_torso",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "in_PELVIS": true,
+     "in_TORSO_INNER": false,
+     "in_TORSO_SHELL": false,
+     "mask_hex": "0x00020000",
+     "primary_geom": 18,
+     "part_id": 18,
+     "bit_position": 17,
+     "mask_bit_hex": "0x00020000"
+    }
+   }
+  },
+  {
+   "id": "TV-PELVIS-04",
+   "category": "torso_shell_inner_exclusive",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "violations": 0,
+     "all_cells_checked": 7200000
+    }
+   }
+  },
+  {
+   "id": "TV-CLAV-01",
+   "category": "clav_inner_allowed_double_bit",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "in_CLAV": true,
+     "in_TORSO_INNER": true,
+     "mask_hex": "0x00000044",
+     "primary_geom": 3
+    }
+   }
+  },
+  {
+   "id": "TV-SUB-01",
+   "category": "subregion_glow_diagnostic",
+   "status": "SKIP",
+   "detail": {
+    "note": "输入为设计描述（'tip+(0,-0.002,0.002)+(0.010,0,0)…'），未指定 s/fingerIndex，无唯一可执行实例化"
+   }
+  },
+  {
+   "id": "TV-SUB-02",
+   "category": "subregion_parent_union",
+   "status": "SKIP",
+   "detail": {
+    "note": "全格 HAND 并集定义式断言需全格扫描 + handSolidContains 全量对照（量词弱化风险），本轮以 SKIP 如实记录"
+   }
+  },
+  {
+   "id": "TV-THRESH-01",
+   "category": "head_neck_verdict",
+   "status": "SKIP",
+   "detail": {
+    "note": "headNeckMeasure 默认几何路径可跑，但 input 为显式区间（HEAD_y/NECK_y）与 options.head_y 的映射未经授权确认，保守 SKIP"
+   }
+  },
+  {
+   "id": "TV-THRESH-02",
+   "category": "unapproved_mco_no_pass",
+   "status": "SKIP",
+   "detail": {
+    "note": "approval_status 语义（REFERENCED_PENDING_APPROVAL）无生产函数映射"
+   }
+  },
+  {
+   "id": "TV-THRESH-03",
+   "category": "shoulder_unapproved_no_pass",
+   "status": "SKIP",
+   "detail": {
+    "note": "approval_status 语义（CANDIDATE_PENDING_PER_PAIR_APPROVAL）无生产函数映射"
+   }
+  },
+  {
+   "id": "TV-GRID-07",
+   "category": "evaluated_cache_lifecycle",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "first_computed": true,
+     "second_cached": true,
+     "eval_bit_set": false,
+     "first_m_hex": "0x00000000"
+    }
+   }
+  },
+  {
+   "id": "TV-GRID-08",
+   "category": "evaluated_cache_integrity",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "reserved_set_eval1_throws": true,
+     "eval0_semantic_throws": true
+    }
+   }
+  },
+  {
+   "id": "TV-PELVIS-05",
+   "category": "pelvis_geometry_boundary_degenerate",
+   "status": "PASS",
+   "detail": {
+    "actual": {
+     "boundary_q_eq_1": {
+      "q": 1,
+      "inside": true,
+      "boundary_included": true
+     },
+     "inside_center_q_eq_0": {
+      "q": 0,
+      "inside": true
+     },
+     "outside_q_gt_1": {
+      "q": 1.6023073225444642,
+      "inside": false
+     },
+     "degenerate_rx_0": {
+      "error": "E_INVALID_GEOMETRY"
+     }
+    }
+   }
+  },
+  {
+   "id": "TV-THRESH-04",
+   "category": "head_neck_interval_extraction",
+   "status": "SKIP",
+   "detail": {
+    "note": "区间提取的输入映射同 TV-THRESH-01，保守 SKIP"
+   }
+  },
+  {
+   "id": "TV-THRESH-05",
+   "category": "head_neck_discontinuous_intervals",
+   "status": "SKIP",
+   "detail": {
+    "note": "headNeckEvaluateIntervals 可跑，但 input 的单侧 synthetic_region_intervals 与双侧参数的映射不明确，保守 SKIP"
+   }
+  },
+  {
+   "id": "TV-THRESH-06",
+   "category": "head_neck_invalid_geometry",
+   "status": "SKIP",
+   "detail": {
+    "note": "四类无效几何抛错可由 mergeClosedIntervals/headNeckMeasure 触发，但用例组合的期望结构需逐项授权确认，保守 SKIP"
+   }
+  }
+ ]
+}
